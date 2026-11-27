@@ -1,252 +1,322 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="cert_page_title">Certificados | Gabriel Felipe</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../CSS/style.css">
-    <link rel="stylesheet" href="../CSS/certificados.css">
-    <link rel="shortcut icon" href="../IMG/favicon.png" type="image/x-icon">    
-</head>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0b"><meta name="description" content="Arquivo de certificados e conquistas de Gabriel Felipe."><title>Certificate Archive — Gabriel Felipe</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090a0b;--surface:#121516;--surface-2:#191c1d;--ink:#f6f2eb;--muted:#a4a39c;--orange:#ff6d2f;--orange2:#ff9f43;--gold:#ffd783;--line:rgba(245,235,218,.13);--teal:#8ff0df;--max:1320px;--ease:cubic-bezier(.2,.8,.2,1)}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 75% 5%,rgba(255,104,38,.13),transparent 29%),radial-gradient(ellipse at 5% 55%,rgba(255,191,83,.05),transparent 28%),var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E")}a{color:inherit;text-decoration:none}a:hover{text-decoration:none!important}button,input,select{font:inherit}button{color:inherit}img{max-width:100%;display:block}::selection{background:rgba(255,109,47,.36);color:white}:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font:500 .65rem "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--orange2)}
+.header{position:sticky;top:10px;z-index:40;margin:10px auto 0;width:min(1360px,calc(100% - 24px))}.nav-shell{min-height:64px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid rgba(255,255,255,.09);border-radius:17px;background:rgba(11,12,12,.76);backdrop-filter:blur(22px) saturate(135%);box-shadow:0 16px 40px rgba(0,0,0,.28)}.brand{display:flex;align-items:center;gap:10px}.brand-icon{width:32px;height:32px;border:1px solid rgba(255,164,73,.42);border-radius:10px;background:linear-gradient(140deg,rgba(255,107,43,.25),rgba(255,211,106,.05));display:grid;place-items:center;color:var(--gold)}.brand strong{font:700 .95rem "Space Grotesk",sans-serif;letter-spacing:.1em}.brand small{display:block;color:#868780;font:400 .52rem "DM Mono",monospace;letter-spacing:.12em}.nav-links{display:flex;gap:clamp(12px,2.4vw,30px);align-items:center}.nav-links a{color:#b7b7b1;font-size:.73rem;transition:color .2s,transform .2s}.nav-links a::after{display:none!important;content:none!important}.nav-links a:hover{color:white;transform:translateY(-1px)}.nav-links .active{color:var(--gold);padding:9px 12px;border:1px solid rgba(255,177,79,.24);border-radius:10px;background:rgba(255,112,41,.07)}.lang-select{border:1px solid var(--line);border-radius:10px;padding:8px 9px;background:#151718;color:#eae6dd;font-size:.68rem}.menu-toggle{display:none;width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:#17191a}.menu-toggle span{display:block;width:16px;height:1px;margin:5px auto;background:#fff}
+.hero{position:relative;overflow:hidden;padding:118px 0 88px}.hero::before{content:"";position:absolute;right:4%;top:4%;width:38vw;max-width:520px;aspect-ratio:1;border:1px solid rgba(255,183,89,.12);border-radius:50%;transform:rotateX(66deg) rotateZ(-18deg);box-shadow:0 0 70px rgba(255,105,37,.07),inset 0 0 50px rgba(255,157,65,.035);animation:orbit 40s linear infinite;pointer-events:none}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:40px}.hero h1{margin:18px 0 18px;font:600 clamp(3.6rem,8.4vw,7.8rem)/.88 "Space Grotesk",sans-serif;letter-spacing:-.08em;max-width:830px}.hero h1 em{font-style:normal;color:var(--orange2);background:linear-gradient(100deg,#ff6b2d,#ffb04c 60%,#ffe5a6);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{max-width:600px;color:#aaa9a2;font-size:.93rem}.hero-side{max-width:330px;margin-left:auto;border-left:1px solid rgba(255,154,70,.34);padding:5px 0 5px 20px;color:#aaa9a2;font-size:.78rem}.hero-side strong{display:block;margin-bottom:7px;color:#f1e8d9;font:600 1.08rem "Space Grotesk",sans-serif}.hero-stats{display:flex;gap:18px;margin-top:24px}.hero-stat{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}.hero-stat b{display:block;color:var(--gold);font:600 1.2rem "Space Grotesk",sans-serif}.hero-stat span{color:#97968f;font:400 .56rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.collection{padding:8px 0 90px}.collection-top{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.08)}.collection-top h2{margin:0;font:600 clamp(1.7rem,3vw,2.6rem) "Space Grotesk",sans-serif;letter-spacing:-.05em}.collection-top p{margin:6px 0 0;color:#989991;font-size:.76rem}.collection-index{color:#868780;font:400 .6rem "DM Mono",monospace;letter-spacing:.1em}.control-bar{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:18px;align-items:center;padding:24px 0 18px}.search{position:relative}.search input{width:100%;height:48px;padding:0 44px 0 15px;border:1px solid rgba(255,255,255,.11);border-radius:13px;background:rgba(255,255,255,.035);color:var(--ink);font-size:.8rem;outline:none;transition:border-color .2s,box-shadow .2s}.search input::placeholder{color:#777973}.search input:focus{border-color:rgba(255,169,84,.58);box-shadow:0 0 0 4px rgba(255,109,47,.08)}.search span{position:absolute;right:15px;top:50%;transform:translateY(-50%);color:var(--orange2)}.filter-list{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}.filter-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid rgba(255,255,255,.1);border-radius:11px;background:rgba(255,255,255,.025);color:#aaa9a2;font-size:.7rem;cursor:pointer;transition:all .2s}.filter-chip:hover{border-color:rgba(255,175,83,.42);color:#fff;background:rgba(255,117,44,.07)}.filter-chip.is-active{border-color:transparent;color:#20120a;background:linear-gradient(110deg,var(--orange),var(--orange2) 70%,var(--gold));box-shadow:0 8px 22px rgba(255,107,42,.16);font-weight:800}.filter-chip b{min-width:19px;padding:2px 5px;border-radius:6px;background:rgba(0,0,0,.18);font:500 .58rem "DM Mono",monospace;text-align:center}.results-line{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 18px;color:#82837d;font:400 .61rem "DM Mono",monospace;letter-spacing:.09em;text-transform:uppercase}
+.cards-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;perspective:1600px}.cert-card{--rx:0deg;--ry:0deg;--mx:50%;--my:50%;position:relative;min-width:0;overflow:hidden;border-radius:17px;border:1px solid rgba(247,220,171,.16);background:linear-gradient(155deg,#1b1d1e,#101213);box-shadow:0 15px 42px rgba(0,0,0,.29),inset 0 1px rgba(255,255,255,.045);transform:perspective(1200px) rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;transition:transform .16s ease-out,border-color .3s,box-shadow .3s;animation:card-arrive .55s var(--ease) both;animation-delay:var(--delay,0ms)}.cert-card:hover{border-color:rgba(255,187,99,.4);box-shadow:0 25px 60px rgba(0,0,0,.45),0 0 32px rgba(255,109,47,.09),inset 0 1px rgba(255,255,255,.08)}.cert-card::before{content:"";position:absolute;z-index:4;inset:0;pointer-events:none;opacity:0;border-radius:inherit;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.36),rgba(255,191,112,.14) 13%,rgba(116,240,222,.1) 25%,rgba(255,108,57,.12) 42%,transparent 66%);mix-blend-mode:screen;transition:opacity .3s}.cert-card:hover::before{opacity:.75}.cert-card::after{content:"";position:absolute;z-index:4;inset:-50% -20%;pointer-events:none;opacity:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.16) 48%,rgba(143,240,223,.08) 50%,transparent 57%);transform:translateX(-65%) rotate(8deg);transition:opacity .25s}.cert-card:hover::after{opacity:1;animation:foil-sweep 1.1s var(--ease) both}.cert-art{position:relative;height:218px;overflow:hidden;background:radial-gradient(circle at 54% 37%,rgba(255,120,45,.2),transparent 55%),linear-gradient(145deg,#27221d,#111314)}.cert-art img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.08);transition:transform .7s var(--ease),filter .5s}.cert-card:hover .cert-art img{transform:scale(1.055);filter:saturate(1.14) contrast(1.06)}.cert-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,6,.08),transparent 38%,rgba(6,8,8,.78));pointer-events:none}.archive-code{position:absolute;z-index:2;left:13px;top:13px;padding:6px 8px;border:1px solid rgba(255,255,255,.23);border-radius:7px;background:rgba(7,8,8,.56);backdrop-filter:blur(8px);font:500 .54rem "DM Mono",monospace;letter-spacing:.11em;color:#f1e9dc}.category-sigil{position:absolute;z-index:3;top:12px;right:12px;width:45px;height:45px;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(255,205,128,.55);border-radius:14px;background:linear-gradient(145deg,rgba(20,20,18,.91),rgba(9,10,10,.8));box-shadow:0 6px 22px rgba(0,0,0,.3),inset 0 1px rgba(255,255,255,.14);backdrop-filter:blur(9px)}.category-sigil::after{content:attr(data-fallback);color:var(--gold);font:600 .52rem "DM Mono",monospace;letter-spacing:.05em}.category-sigil.has-icon::after{display:none}.category-sigil img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain}.art-title{position:absolute;z-index:2;left:15px;right:65px;bottom:14px;color:#fff;font:500 .57rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;text-shadow:0 2px 12px #000}.cert-info{position:relative;z-index:5;padding:17px 16px 15px;transform:translateZ(18px)}.cert-title{margin:0 0 5px;font:600 1.06rem/1.15 "Space Grotesk",sans-serif;letter-spacing:-.025em}.cert-subtitle{margin:0 0 11px;color:#a7a59d;font-size:.67rem}.cert-issuer{display:flex;align-items:center;gap:7px;margin-bottom:10px;color:#f0b77e;font-size:.68rem}.issuer-mark{width:6px;height:6px;border-radius:50%;background:var(--orange);box-shadow:0 0 9px rgba(255,109,47,.8)}.cert-description{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:38px;margin:0;color:#9b9b94;font-size:.67rem;line-height:1.45}.cert-skills{display:flex;gap:5px;flex-wrap:wrap;margin-top:12px;min-height:23px}.cert-skills span{max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 6px;border:1px solid rgba(255,255,255,.08);border-radius:6px;color:#b4b2aa;font:400 .52rem "DM Mono",monospace}.cert-meta{display:flex;justify-content:space-between;gap:7px;margin-top:13px;padding-top:11px;border-top:1px solid rgba(255,255,255,.08);color:#8e8e87;font:400 .56rem "DM Mono",monospace}.cert-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:13px}.card-action{min-height:38px;padding:7px 8px;border:1px solid rgba(255,255,255,.12);border-radius:9px;background:rgba(255,255,255,.035);color:#d6d2c9;font-size:.63rem;font-weight:700;cursor:pointer;transition:all .2s}.card-action:hover{transform:translateY(-2px);border-color:rgba(255,183,94,.4);background:rgba(255,117,44,.1);color:white}.card-action.primary{color:#21120a;border-color:transparent;background:linear-gradient(110deg,var(--orange),var(--orange2));}.card-action.primary:hover{box-shadow:0 8px 20px rgba(255,109,47,.22)}.empty-state{grid-column:1/-1;padding:70px 20px;text-align:center;border:1px dashed rgba(255,255,255,.15);border-radius:18px;color:#aaa}.pagination{display:flex;justify-content:center;align-items:center;gap:7px;margin-top:28px;flex-wrap:wrap}.page-button{min-width:38px;height:38px;padding:0 11px;border:1px solid rgba(255,255,255,.11);border-radius:10px;background:rgba(255,255,255,.03);color:#aaa;font-size:.68rem;cursor:pointer}.page-button:hover,.page-button.is-active{border-color:rgba(255,176,75,.4);color:#1b1009;background:linear-gradient(110deg,var(--orange),var(--gold))}.page-button:disabled{opacity:.35;cursor:not-allowed}.page-count{margin-left:8px;color:#878780;font:400 .59rem "DM Mono",monospace}
+.footer{padding:50px 0 22px;border-top:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:34px}.footer-brand p{max-width:290px;color:#92938c;font-size:.76rem}.footer-head{margin:4px 0 14px;color:var(--orange2);font:500 .59rem "DM Mono",monospace;letter-spacing:.13em;text-transform:uppercase}.footer-column a{display:block;margin:9px 0;color:#aaa9a2;font-size:.72rem;transition:color .2s,transform .2s}.footer-column a:hover{color:var(--gold);transform:translateX(3px)}.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:17px;border-top:1px solid rgba(255,255,255,.07);color:#74756e;font:400 .58rem "DM Mono",monospace}.modal-backdrop,.viewer-backdrop{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(3,4,4,.82);backdrop-filter:blur(18px)}.modal-backdrop.is-open,.viewer-backdrop.is-open{display:flex;animation:fade-in .25s both}.detail-dialog{position:relative;width:min(940px,100%);max-height:90vh;overflow:auto;display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid rgba(255,182,95,.26);border-radius:22px;background:linear-gradient(145deg,#1c1f1f,#101212);box-shadow:0 35px 100px rgba(0,0,0,.65)}.detail-art{position:relative;min-height:420px;background:radial-gradient(circle at 50% 40%,rgba(255,110,46,.2),transparent 48%),#151717}.detail-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.88}.detail-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,8,8,.55))}.detail-copy{padding:27px}.detail-head{display:flex;justify-content:space-between;gap:14px;align-items:start}.detail-head h2{margin:3px 0 5px;font:600 1.8rem "Space Grotesk",sans-serif;letter-spacing:-.05em}.detail-head p{margin:0;color:#aaa9a2;font-size:.73rem}.close-button{width:39px;height:39px;flex:0 0 auto;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.04);cursor:pointer}.detail-data{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:23px 0}.detail-field{padding:11px;border:1px solid rgba(255,255,255,.075);border-radius:11px;background:rgba(255,255,255,.02)}.detail-field small{display:block;color:#8c8d87;font:400 .53rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.detail-field strong{display:block;margin-top:4px;color:#e6e1d8;font-size:.72rem}.detail-description{color:#b0afa8;font-size:.76rem;line-height:1.65}.detail-skills{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 22px}.detail-skills span{padding:5px 8px;border:1px solid rgba(255,170,80,.17);border-radius:7px;color:#f1c592;font-size:.61rem}.detail-actions{display:flex;gap:9px;flex-wrap:wrap}.pdf-action,.viewer-action{min-height:42px;padding:0 13px;display:inline-flex;align-items:center;gap:8px;border-radius:10px;font-size:.69rem;font-weight:800;cursor:pointer}.pdf-action{border:0;background:linear-gradient(110deg,var(--orange),var(--orange2));color:#22140d}.viewer-action{border:1px solid var(--line);background:rgba(255,255,255,.035);color:#eee}.viewer-backdrop{z-index:90;overflow:hidden;background:radial-gradient(ellipse at 20% 40%,rgba(36,112,124,.18),transparent 35%),radial-gradient(ellipse at 80% 53%,rgba(232,80,35,.2),transparent 38%),rgba(4,5,5,.91)}.viewer-backdrop::before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at 45% 50%,rgba(255,198,105,.1),transparent 34%);filter:blur(55px);animation:ambient 8s ease-in-out infinite alternate}.viewer-close{position:absolute;top:24px;right:26px;z-index:4;width:46px;height:46px;border:1px solid rgba(255,255,255,.26);border-radius:50%;background:rgba(12,14,14,.45);backdrop-filter:blur(10px);font-size:1.2rem;cursor:pointer}.viewer-stage{position:relative;z-index:1;width:min(100%,760px);display:grid;justify-items:center;gap:18px;perspective:1600px}.viewer-label,.viewer-hint{margin:0;color:#aaa79e;font:500 .58rem "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase}.viewer-hint{color:#8d8c85}.viewer-card{--rx:0deg;--ry:0deg;--mx:50%;--my:50%;position:relative;width:min(76vw,360px);aspect-ratio:.70;overflow:hidden;border-radius:24px;border:2px solid rgba(255,219,161,.72);background:#171a1a;box-shadow:0 32px 100px rgba(0,0,0,.68),0 0 55px rgba(255,104,43,.16),inset 0 1px rgba(255,255,255,.7);transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;transition:transform .12s ease-out}.viewer-card::before{content:"";position:absolute;z-index:5;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.38),rgba(255,192,115,.18) 14%,rgba(129,240,222,.17) 25%,rgba(255,98,61,.13) 43%,transparent 68%);mix-blend-mode:screen;opacity:.66}.viewer-card::after{content:"";position:absolute;z-index:6;inset:-25%;pointer-events:none;background:linear-gradient(115deg,transparent 39%,rgba(255,255,255,.32) 47%,rgba(143,240,223,.16) 50%,transparent 57%);transform:translateX(-45%) rotate(8deg);animation:viewer-shine 6s ease-in-out infinite}.viewer-art{position:relative;height:48%;overflow:hidden;background:linear-gradient(145deg,#24221e,#101212)}.viewer-art img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.08)}.viewer-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(14,15,15,.62))}.viewer-sigil{position:absolute;z-index:2;top:14px;right:14px;width:46px;height:46px;display:grid;place-items:center;border-radius:14px;border:1px solid rgba(255,221,169,.75);background:rgba(12,14,14,.76);backdrop-filter:blur(8px);color:var(--gold);font:600 .54rem "DM Mono",monospace;text-align:center}.viewer-sigil img{width:30px;height:30px;object-fit:contain}.viewer-archive{position:absolute;z-index:2;left:14px;top:17px;color:#fff;font:500 .54rem "DM Mono",monospace;letter-spacing:.12em}.viewer-content{position:relative;height:52%;padding:17px 19px;background:linear-gradient(145deg,rgba(31,33,31,.98),rgba(15,17,17,.99));display:flex;flex-direction:column}.viewer-meta{display:flex;justify-content:space-between;gap:8px;color:#e8b475;font:500 .52rem "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.viewer-content h2{margin:11px 0 2px;font:600 clamp(1.2rem,4vw,1.65rem)/1.03 "Space Grotesk",sans-serif;letter-spacing:-.045em}.viewer-subtitle{margin:0;color:#aaa9a0;font-size:.63rem}.viewer-description{margin:10px 0;color:#c1beb4;font-size:.61rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.viewer-skills-label{margin-top:auto;color:#e5b57c;font:500 .5rem "DM Mono",monospace;letter-spacing:.14em}.viewer-skills{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.viewer-skills span{padding:4px 6px;border:1px solid rgba(255,255,255,.16);border-radius:5px;color:#d7d3c8;font:400 .49rem "DM Mono",monospace}.viewer-foot{display:flex;justify-content:space-between;gap:8px;margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.12);color:#aaa69a;font:400 .5rem "DM Mono",monospace}.viewer-backdrop.is-open .viewer-card{animation:card-open .55s var(--ease) both}.notification{position:fixed;z-index:120;right:18px;bottom:18px;max-width:min(360px,calc(100% - 36px));padding:13px 16px;border:1px solid rgba(255,171,83,.3);border-radius:12px;background:#171918;color:#eee;font-size:.75rem;box-shadow:0 15px 42px rgba(0,0,0,.4);animation:fade-in .2s both}
+@keyframes orbit{to{rotate:1turn}}@keyframes foil-sweep{to{transform:translateX(65%) rotate(8deg)}}@keyframes viewer-shine{0%,25%{transform:translateX(-55%) rotate(8deg)}70%,100%{transform:translateX(55%) rotate(8deg)}}@keyframes card-arrive{from{opacity:0;transform:perspective(1200px) translateY(18px) rotateX(2deg)}to{opacity:1}}@keyframes fade-in{from{opacity:0}to{opacity:1}}@keyframes card-open{from{opacity:0;transform:translateY(18px) scale(.92) rotateX(8deg)}to{opacity:1;transform:translateY(0) scale(1) rotateX(0)}}@keyframes ambient{to{transform:translate(3%,-2%) scale(1.1);opacity:.65}}
+@media(max-width:1100px){.cards-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr .8fr}.footer-grid{grid-template-columns:1.3fr 1fr 1fr}.footer-column:last-child{grid-column:2/4}}
+@media(max-width:820px){.header{top:6px}.nav-shell{padding:0 12px}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;padding:12px;border:1px solid var(--line);border-radius:15px;background:rgba(11,12,12,.97);box-shadow:0 20px 42px rgba(0,0,0,.4)}.nav-links.is-open{display:grid;gap:2px}.nav-links a{padding:10px;font-size:.8rem}.nav-links .active{width:fit-content}.menu-toggle{display:block}.hero{padding:95px 0 64px}.hero-grid{grid-template-columns:1fr;gap:22px}.hero-side{max-width:560px;margin:0}.hero h1{font-size:clamp(3.5rem,12vw,6.4rem)}.control-bar{grid-template-columns:1fr}.filter-list{justify-content:flex-start}.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-dialog{grid-template-columns:.75fr 1.25fr}.detail-art{min-height:350px}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.hero{padding:84px 0 54px}.hero h1{font-size:clamp(3rem,14vw,5rem)}.hero-stats{gap:8px}.hero-stat{padding:10px}.hero-stat b{font-size:1rem}.hero-stat span{font-size:.48rem}.collection-top{grid-template-columns:1fr}.collection-index{display:none}.filter-list{gap:6px}.filter-chip{padding:8px 9px;font-size:.63rem}.cards-grid{grid-template-columns:1fr;gap:13px}.cert-art{height:235px}.cert-info{padding:17px}.cert-title{font-size:1.16rem}.cert-description{-webkit-line-clamp:3;min-height:48px}.cert-skills span{max-width:145px}.detail-dialog{grid-template-columns:1fr;max-height:92vh}.detail-art{min-height:220px;max-height:220px}.detail-copy{padding:19px}.detail-data{margin:15px 0}.viewer-backdrop{padding:10px}.viewer-close{top:13px;right:13px}.viewer-card{width:min(82vw,360px)}.viewer-label,.viewer-hint{font-size:.48rem}.footer-grid{grid-template-columns:1fr 1fr;gap:22px 14px}.footer-column:last-child{grid-column:auto}.footer-bottom{flex-direction:column}.modal-backdrop,.viewer-backdrop{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.cert-card{transform:none!important}}
+</style></head>
 <body>
-    <header id="main-header" class="glass-dark fixed w-full z-50 transition-all duration-300">
-        <nav class="container mx-auto px-6 py-4">
-            <div class="flex justify-between items-center">
-                <a href="../index.html#home" class="site-logo text-2xl font-bold text-white hover:scale-105 transition-transform">
-                    <img src="../IMG/favicon.jpg" alt="CAFÉ" class="logo-image">
-                </a>
-
-                <div class="hidden md:flex space-x-10">
-                    <a href="../index.html#home" class="nav-link text-gray-300" data-i18n="nav_home">Home</a>
-                    <a href="../index.html#about" class="nav-link text-gray-300" data-i18n="nav_about">About Me</a>
-                    <a href="../index.html#skills" class="nav-link text-gray-300" data-i18n="nav_skills">Skills</a>
-                    <a href="../index.html#projects" class="nav-link text-gray-300" data-i18n="nav_projects">Projects</a>
-                    <a href="../index.html#experience" class="nav-link text-gray-300" data-i18n="nav_experience">Experience</a>
-                    <a href="./videos.html" class="nav-link text-gray-300" data-i18n="nav_videos">Videos</a>
-                    <a href="../index.html#contact" class="nav-link text-gray-300" data-i18n="nav_contact">Contact</a>
-                    <a href="./certificados.html" class="nav-link text-gray-300 active" data-i18n="nav_certificates">Certificates</a>
-                </div>
-
-                <div class="flex items-center space-x-4">
-                    <!-- Language Selector -->
-                    <div class="lang-selector" id="lang-selector">
-                        <button class="lang-btn" id="lang-btn" aria-label="Selecionar idioma" data-i18n-aria-label="select_language">
-                            <span id="lang-flag">🇧🇷</span>
-                            <span id="lang-code">PT</span>
-                            <i class="fas fa-chevron-down lang-arrow"></i>
-                        </button>
-                        <div class="lang-dropdown" id="lang-dropdown">
-                            <button class="lang-option active" data-lang="pt"><span class="lang-flag-emoji">🇧🇷</span><span>Português</span></button>
-                            <button class="lang-option" data-lang="en"><span class="lang-flag-emoji">🇺🇸</span><span>English</span></button>
-                            <button class="lang-option" data-lang="es"><span class="lang-flag-emoji">🇪🇸</span><span>Español</span></button>
-                        </div>
-                    </div>
-                    <button class="md:hidden text-gray-300 focus:outline-none" aria-label="Abrir menu" aria-expanded="false" data-i18n-aria-label="open_menu">
-                        <i class="fas fa-bars text-xl"></i>
-                    </button>
-             
-                </div>
-            </div>
-
-            <div class="md:hidden mt-4 hidden glass rounded-lg p-4">
-                <div class="flex flex-col space-y-3">
-                    <a href="../index.html#home" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_home">Home</a>
-                    <a href="../index.html#about" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_about">About Me</a>
-                    <a href="../index.html#skills" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_skills">Skills</a>
-                    <a href="../index.html#projects" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_projects">Projects</a>
-                    <a href="../index.html#experience" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_experience">Experience</a>
-                    <a href="./videos.html" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_videos">Videos</a>
-                    <a href="../index.html#contact" class="text-gray-300 hover:text-purple-400 transition-colors py-2" data-i18n="nav_contact">Contact</a>
-                    <a href="./certificados.html" class="text-purple-300 transition-colors py-2" data-i18n="nav_certificates">Certificates</a>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title fade-in" data-i18n="cert_hero_title">My <span>Professional Certificates</span></h1>
-                <p class="hero-subtitle fade-in" data-i18n="cert_hero_subtitle">
-                    A collection of certifications and qualifications demonstrating expertise across various technologies and methodologies.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certificates Section -->
-    <section id="certificates" class="section-padding">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title" data-i18n="cert_section_title">Certificates Collection</h2>
-                <p class="section-subtitle" data-i18n="cert_section_subtitle">Browse through my professional certifications</p>
-            </div>
-
-            <!-- Search Bar -->
-            <div class="search-container fade-in">
-                <input type="text" id="search-input" class="search-input" data-i18n-placeholder="cert_search_placeholder" placeholder="Search certificates...">
-                <i class="fas fa-search search-icon"></i>
-            </div>
-
-            <!-- Filters -->
-            <div class="filters-container fade-in" id="filters-container">
-                <!-- Filtros serão gerados dinamicamente -->
-            </div>
-
-            <!-- Results Counter -->
-            <div class="page-info fade-in" id="results-count">
-                Showing certificates...
-            </div>
-
-            <!-- Certificates Grid -->
-            <div class="certificates-grid" id="certificates-container">
-                <!-- Certificates will be loaded here -->
-            </div>
-
-            <!-- Pagination -->
-            <div class="pagination-container fade-in" id="pagination-container">
-                <!-- Paginação será gerada dinamicamente -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section-padding">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title" data-i18n="cert_contact_title">Let's Stay Connected</h2>
-                <p class="section-subtitle" data-i18n="cert_contact_subtitle">Feel free to reach out for professional opportunities</p>
-            </div>
-            
-          <div class="social-links fade-in">
-            <a href="https://github.com/CAFE2l" class="social-link" target="_blank" title="GitHub">
-                <img src="../icons/github.png" alt="GitHub" style="width: 2em; height: 2em; object-fit: contain;">
-            </a>
-            <a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" class="social-link" target="_blank" title="LinkedIn">
-                <img src="../icons/LinkedIn.png" alt="LinkedIn" style="width: 2em; height: 2em; object-fit: contain;">
-            </a>
-            <a href="mailto:gutiajs@gmail.com" class="social-link" title="Email">
-                <img src="../icons/Gmail.png" alt="Gmail" style="width: 2em; height: 2em; object-fit: contain;">
-            </a>
-            <a href="https://x.com/ct_cafe87877" class="social-link" target="_blank" title="Twitter">
-                <img src="../icons/Twitter.png" alt="Twitter" style="width: 2em; height: 2em; object-fit: contain;">
-            </a>
-            <a href="https://api.whatsapp.com/send/?phone=5541996713782" class="social-link" target="_blank" title="WhatsApp">
-                <img src="../icons/Whatsapp.png" alt="WhatsApp" style="width: 2em; height: 2em; object-fit: contain;">
-            </a>
-        </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <a href="../index.html" class="logo footer-logo"><span class="logo-mark">&lt;</span>CAFÉ<span class="logo-slash">/</span><span class="logo-mark">&gt;</span></a>
-                <div class="footer-text">
-                    <p data-i18n="cert_footer">© 2026 Professional Portfolio. All rights reserved.</p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Certificate Modal -->
-    <div class="modal-overlay" id="certificate-modal">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-close">
-                <i class="fas fa-times"></i>
-            </button>
-            <div class="modal-header">
-                <h3 class="modal-title" id="modal-title">Certificate Title</h3>
-                <p class="modal-subtitle" id="modal-subtitle">Certificate Subtitle</p>
-            </div>
-            <div class="modal-body">
-                <div class="modal-image">
-                    <embed id="modal-pdf" src="" type="application/pdf" style="display: none; width: 80%; height: 100%; border: none; object-fit: cover;" toolbar="0" navpanes="0" scrollbar="0" page="1">
-                    <img id="modal-image" src="" alt="Certificate" style="display: none; width: 80%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="modal-details">
-                    <div class="detail-group">
-                        <h4><i class="fas fa-info-circle"></i> <span data-i18n="cert_details">Details</span></h4>
-                        <div class="detail-item">
-                            <span class="detail-label" data-i18n="cert_issuer">Issuer:</span>
-                            <span class="detail-value" id="modal-issuer">-</span>
-                        </div>
-                        <div class="detail-item">
-                            <span class="detail-label" data-i18n="cert_date">Date:</span>
-                            <span class="detail-value" id="modal-date">-</span>
-                        </div>
-                        <div class="detail-item">
-                            <span class="detail-label" data-i18n="cert_duration">Duration:</span>
-                            <span class="detail-value" id="modal-duration">-</span>
-                        </div>
-                        <div class="detail-item">
-                            <span class="detail-label" data-i18n="cert_id">ID:</span>
-                            <span class="detail-value" id="modal-id">-</span>
-                        </div>
-                    </div>
-                    <div class="detail-group">
-                        <h4><i class="fas fa-tools"></i> <span data-i18n="cert_skills_label">Skills</span></h4>
-                        <div class="modal-skills" id="modal-skills"></div>
-                    </div>
-                </div>
-                <p class="modal-description" id="modal-description"></p>
-                <div style="margin-top: 30px; display: flex; gap: 15px; flex-wrap: wrap;">
-                    <button class="action-btn view-btn" id="modal-download-pdf">
-                        <i class="fas fa-download"></i> <span data-i18n="cert_download">Baixar PDF</span>
-                    </button>
-                    <button class="action-btn download-btn" id="modal-card-view">
-                        <i class="fas fa-sparkles"></i> <span>Ver Card Animado</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="collectible-overlay" id="collectible-overlay" aria-hidden="true">
-        <button class="collectible-close" id="collectible-close" aria-label="Fechar card"><i class="fas fa-times"></i></button>
-        <div class="collectible-stage">
-            <p class="collectible-kicker">GABRIEL FELIPE <span>／</span> CERTIFICATE ARCHIVE</p>
-            <article class="collectible-card" id="collectible-card" aria-label="Card colecionável do certificado">
-                <div class="collectible-card-art"><img id="collectible-image" src="" alt=""><span class="collectible-art-index">ARCHIVE <b id="collectible-index">001</b></span></div>
-                <div class="collectible-card-content">
-                    <div class="collectible-card-top"><span id="collectible-issuer">ISSUER</span><span class="collectible-edition">✦ SPECIAL EDITION</span></div>
-                    <h2 id="collectible-title">Certificate</h2>
-                    <p class="collectible-subtitle" id="collectible-subtitle"></p>
-                    <div class="collectible-skills-label">SKILL CONSTELLATION</div>
-                    <div class="collectible-skills" id="collectible-skills"></div>
-                    <div class="collectible-card-foot"><span id="collectible-date"></span><span id="collectible-duration"></span><b id="collectible-id"></b></div>
-                </div>
-            </article>
-            <p class="collectible-hint">MOVE TO CATCH THE LIGHT <span>✳</span></p>
-        </div>
-    </div>
-
-    <script src="../JAVASCRIPT/i18n.js"></script>
-    <script>
-        // ====== CERT PAGE i18n BRIDGE ======
-        function updateCertPageStrings(t) {
-            const searchInput = document.getElementById('search-input');
-            if (searchInput && t.cert_search_placeholder) searchInput.placeholder = t.cert_search_placeholder;
-
-            if (typeof FilterManager !== 'undefined') {
-                FilterManager.applyFilters();
-                FilterManager.renderFilters();
-                CertificateRenderer.render();
-                ModalManager.refresh();
+<header class="header"><div class="nav-shell"><a class="brand" href="../index.html#home"><span class="brand-icon">✦</span><span><strong>CAFÉ</strong><small>LEARNING ARCHIVE</small></span></a><nav class="nav-links" id="site-nav" aria-label="Navegação"><a href="../index.html#home" data-l10n="home">Início</a><a href="../index.html#projects" data-l10n="projects">Projetos</a><a class="active" href="#collection" data-l10n="certificates">Certificados</a><a href="../index.html#contact" data-l10n="contact">Contato</a></nav><div style="display:flex;gap:8px;align-items:center"><select class="lang-select" id="language" aria-label="Idioma"><option value="pt">PT</option><option value="en">EN</option><option value="es">ES</option></select><button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button></div></div></header>
+<main><section class="hero"><div class="wrap hero-grid"><div><span class="mono" data-l10n="heroKicker">GABRIEL FELIPE / CERTIFICATE ARCHIVE</span><h1 data-l10n="heroTitle">Aprender.<br><em>Construir.</em><br>Repetir.</h1><p class="hero-copy" data-l10n="heroText">Cada certificado marca uma ideia que saiu do papel. Explore a coleção e abra qualquer conquista como um card digital interativo.</p><div class="hero-stats"><div class="hero-stat"><b id="total-certificates">44</b><span data-l10n="totalLabel">certificados</span></div><div class="hero-stat"><b>3D</b><span data-l10n="motionLabel">cards interativos</span></div><div class="hero-stat"><b>2025—26</b><span data-l10n="periodLabel">período</span></div></div></div><aside class="hero-side"><strong data-l10n="heroSideTitle">Uma coleção feita para explorar.</strong><span data-l10n="heroSideText">Busque por tema, instituição ou habilidade. Passe o cursor para revelar a película holográfica; toque no card para inclinar no celular.</span></aside></div></section>
+<section class="collection" id="collection"><div class="wrap"><div class="collection-top"><div><h2 data-l10n="collectionTitle">Arquivo de conquistas</h2><p data-l10n="collectionText">44 registros · cursos, competências e desenvolvimento profissional</p></div><span class="collection-index">CATALOGUE / 001—044</span></div><div class="control-bar"><label class="search"><input id="search-input" type="search" placeholder="Buscar certificados, skills, instituições..." autocomplete="off"><span>⌕</span></label><div class="filter-list" id="filters"></div></div><div class="results-line"><span id="results-count">Carregando certificados...</span><span data-l10n="sortLabel">ORDEM · ARQUIVO</span></div><div class="cards-grid" id="certificates-grid" aria-live="polite"></div><div class="pagination" id="pagination"></div></div></section></main>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="../index.html#home"><span class="brand-icon">✦</span><span><strong>CAFÉ</strong><small>LEARNING ARCHIVE</small></span></a><p data-l10n="footerCopy">Conhecimento reunido ao longo de uma jornada de criação e desenvolvimento.</p></div><div class="footer-column"><h3 class="footer-head" data-l10n="footerExplore">Explorar</h3><a href="../index.html#home" data-l10n="home">Início</a><a href="../index.html#projects" data-l10n="projects">Projetos</a><a href="#collection" data-l10n="certificates">Certificados</a></div><div class="footer-column"><h3 class="footer-head" data-l10n="footerSocial">Social</h3><a href="https://github.com/CAFE2l" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:gutiajs@gmail.com">E-mail ↗</a></div><div class="footer-column"><h3 class="footer-head" data-l10n="footerContact">Contato</h3><a href="mailto:gutiajs@gmail.com">gutiajs@gmail.com</a><a href="https://api.whatsapp.com/send/?phone=5541996713782" target="_blank" rel="noopener">WhatsApp</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Gabriel Felipe</span><span data-l10n="footerRights">Todos os direitos reservados.</span></div></div></footer>
+<div class="modal-backdrop" id="details-modal" aria-hidden="true"><div class="detail-dialog" role="dialog" aria-modal="true" aria-labelledby="detail-title"><div class="detail-art"><img id="detail-image" src="" alt=""></div><div class="detail-copy"><div class="detail-head"><div><span class="mono" data-l10n="detailKicker">CERTIFICATE DETAIL</span><h2 id="detail-title"></h2><p id="detail-subtitle"></p></div><button class="close-button" data-close-details aria-label="Fechar">×</button></div><div class="detail-data"><div class="detail-field"><small data-l10n="issuer">Instituição</small><strong id="detail-issuer"></strong></div><div class="detail-field"><small data-l10n="date">Data</small><strong id="detail-date"></strong></div><div class="detail-field"><small data-l10n="duration">Duração</small><strong id="detail-duration"></strong></div><div class="detail-field"><small>ID</small><strong id="detail-id"></strong></div></div><p class="detail-description" id="detail-description"></p><div class="detail-skills" id="detail-skills"></div><div class="detail-actions"><a class="pdf-action" id="detail-pdf" href="#" target="_blank" rel="noopener"><span>↓</span><span data-l10n="download">Baixar PDF</span></a><button class="viewer-action" id="detail-viewer"><span>✧</span><span data-l10n="openCard">Ver card animado</span></button></div></div></div></div>
+<div class="viewer-backdrop" id="viewer" aria-hidden="true"><button class="viewer-close" id="viewer-close" aria-label="Fechar card">×</button><div class="viewer-stage"><p class="viewer-label">GABRIEL FELIPE <span>／</span> CERTIFICATE ARCHIVE</p><article class="viewer-card" id="viewer-card"><div class="viewer-art"><img id="viewer-image" src="" alt=""><span class="viewer-archive">ARCHIVE <b id="viewer-index">001</b></span><span class="viewer-sigil" id="viewer-sigil">DEV</span></div><div class="viewer-content"><div class="viewer-meta"><span id="viewer-issuer"></span><span>✦ DIGITAL EDITION</span></div><h2 id="viewer-title"></h2><p class="viewer-subtitle" id="viewer-subtitle"></p><p class="viewer-description" id="viewer-description"></p><span class="viewer-skills-label" data-l10n="skillConstellation">SKILL CONSTELLATION</span><div class="viewer-skills" id="viewer-skills"></div><div class="viewer-foot"><span id="viewer-date"></span><span id="viewer-duration"></span><b id="viewer-id"></b></div></div></article><p class="viewer-hint" data-l10n="viewerHint">MOVE TO CATCH THE LIGHT · TOQUE PARA EXPLORAR</p></div></div>
+<script>
+const CERTIFICATE_CATEGORY_ASSETS={development:'../IMG/certificate-icons/development.svg',design:'../IMG/certificate-icons/design.svg',web3:'../IMG/certificate-icons/web3.svg',language:'../IMG/certificate-icons/language.svg',fullstack:'../IMG/certificate-icons/fullstack.svg',management:'../IMG/certificate-icons/management.svg'};
+const certificateLocale = {
+            pt: {
+                months: {
+                    January: 'Janeiro', February: 'Fevereiro', March: 'Março',
+                    April: 'Abril', May: 'Maio', June: 'Junho', July: 'Julho',
+                    August: 'Agosto', September: 'Setembro', October: 'Outubro',
+                    November: 'Novembro', December: 'Dezembro'
+                },
+                categories: {
+                    development: 'Desenvolvimento', design: 'Design', web3: 'Web3',
+                    language: 'Idiomas', fullstack: 'Full Stack', management: 'Gestão'
+                },
+                hours: 'horas',
+                description: subtitle => `Curso de ${subtitle} com fundamentos, conceitos essenciais, aplicação prática e boas práticas profissionais.`,
+                terms: {
+                    'Javascript Web and Terminal': 'JavaScript Web e Terminal',
+                    'HTML & CSS Practice': 'Prática de HTML e CSS',
+                    'Frontend Framework': 'Framework Frontend',
+                    'Python Developer': 'Desenvolvedor Python',
+                    'Coding for Data': 'Programação para Dados',
+                    'SQL Database': 'Banco de Dados SQL',
+                    'Web Development': 'Desenvolvimento Web',
+                    'React Native Apps': 'Aplicativos React Native',
+                    'CSS Fundamentals': 'Fundamentos de CSS',
+                    'SQL Basics': 'Fundamentos de SQL',
+                    'JavaScript Basics': 'Fundamentos de JavaScript',
+                    'PHP Basic': 'PHP Básico',
+                    'PHP Development': 'Desenvolvimento PHP',
+                    'Object Oriented Programming': 'Programação Orientada a Objetos',
+                    'Object-Oriented Programming': 'Programação Orientada a Objetos',
+                    'Professional Python Development': 'Desenvolvimento Profissional em Python',
+                    'Full Stack Web Development': 'Desenvolvimento Web Full Stack',
+                    'Advanced Database Management': 'Gerenciamento Avançado de Banco de Dados',
+                    'Database Management': 'Gerenciamento de Banco de Dados',
+                    'Database Design': 'Design de Banco de Dados',
+                    'Document Processing': 'Processamento de Documentos',
+                    'Spreadsheet Management': 'Gerenciamento de Planilhas',
+                    'Programming Fundamentals': 'Fundamentos de Programação',
+                    'Programming Concepts': 'Conceitos de Programação',
+                    'Programming Logic': 'Lógica de Programação',
+                    'Python Programming Basics': 'Fundamentos de Programação em Python',
+                    'Introduction to Programming': 'Introdução à Programação',
+                    'Introduction to Python': 'Introdução ao Python',
+                    'Frontend Development': 'Desenvolvimento Frontend',
+                    'Complete Frontend Skills': 'Competências Completas de Frontend',
+                    'Advanced JavaScript Concepts': 'Conceitos Avançados de JavaScript',
+                    'Advanced Python Programming': 'Programação Avançada em Python',
+                    'Advanced CSS Styling': 'Estilização CSS Avançada',
+                    'Advanced Structures': 'Estruturas Avançadas',
+                    'Data Structures': 'Estruturas de Dados',
+                    'Data Science Programming': 'Programação para Ciência de Dados',
+                    'Styling Web Pages': 'Estilização de Páginas Web',
+                    'Web Structure & Semantics': 'Estrutura Web e Semântica',
+                    'Web development Fundamentals': 'Fundamentos de Desenvolvimento Web',
+                    'HTML Fundamentals': 'Fundamentos de HTML',
+                    'PHP Fundamentals': 'Fundamentos de PHP',
+                    'Python Fundamentals': 'Fundamentos de Python',
+                    'Linux Fundamentals': 'Fundamentos de Linux',
+                    'Building Mobile Apps': 'Criação de Aplicativos Mobile',
+                    'Menu and Navigation': 'Menu e Navegação',
+                    'Agile Project Management': 'Gerenciamento Ágil de Projetos',
+                    'Leadership in Scrum': 'Liderança no Scrum',
+                    'Running Agile Projects': 'Execução de Projetos Ágeis',
+                    'Planning with Agile': 'Planejamento Ágil',
+                    'Running Projects with Agile': 'Execução de Projetos com Agilidade',
+                    'Review, retrospective and close projects with agile': 'Revisão, retrospectiva e encerramento de projetos ágeis',
+                    'Engaging People': 'Engajamento de Pessoas',
+                    'Deep Dive into JS': 'Aprofundamento em JavaScript',
+                    'Types and Variables': 'Tipos e Variáveis',
+                    'Database Queries': 'Consultas em Banco de Dados',
+                    'Web Projects': 'Projetos Web',
+                    'Data Modeling': 'Modelagem de Dados',
+                    'Communication Skills': 'Habilidades de Comunicação',
+                    'Algorithm': 'Algoritmo',
+                    'HTML Basis': 'Fundamentos de HTML',
+                    'JavaScript Exploring': 'Explorando JavaScript',
+                    'JavaScript Functions': 'Funções JavaScript',
+                    'Python Module': 'Módulo Python',
+                    'Scrum Part': 'Scrum Parte',
+                    'for Beginners': 'para Iniciantes',
+                    'Fundamentals': 'Fundamentos',
+                    'Basics': 'Básico',
+                    'Intermediate': 'Intermediário',
+                    'Advanced': 'Avançado',
+                    'Development': 'Desenvolvimento',
+                    'Management': 'Gerenciamento',
+                    'Navigation': 'Navegação',
+                    'Functions': 'Funções',
+                    'Variables': 'Variáveis',
+                    'Data Types': 'Tipos de Dados',
+                    'Control Flow': 'Fluxo de Controle',
+                    'Control Structures': 'Estruturas de Controle',
+                    'Problem Solving': 'Resolução de Problemas',
+                    'Responsive Design': 'Design Responsivo',
+                    'Best Practices': 'Boas Práticas',
+                    'File Management': 'Gerenciamento de Arquivos',
+                    'System Configuration': 'Configuração do Sistema',
+                    'Package Installation': 'Instalação de Pacotes',
+                    'Terminal Commands': 'Comandos de Terminal',
+                    'Document Formatting': 'Formatação de Documentos',
+                    'Table of Contents': 'Sumário',
+                    'Decision Structures': 'Estruturas de Decisão',
+                    'Semantic Tags': 'Tags Semânticas',
+                    'Semantic Elements': 'Elementos Semânticos',
+                    'Aggregate Functions': 'Funções Agregadas',
+                    'State Management': 'Gerenciamento de Estado',
+                    'API Integration': 'Integração com API',
+                    'Scope': 'Escopo',
+                    'Relationships': 'Relacionamentos',
+                    'Public Speaking': 'Oratória',
+                    'Team Collaboration': 'Colaboração em Equipe',
+                    'Team Management': 'Gerenciamento de Equipe',
+                    'Team Coordination': 'Coordenação de Equipe',
+                    'Project Management': 'Gerenciamento de Projetos',
+                    'Project Execution': 'Execução de Projetos',
+                    'Project Closure': 'Encerramento de Projetos',
+                    'Progress Tracking': 'Acompanhamento de Progresso',
+                    'Continuous Improvement': 'Melhoria Contínua',
+                    'Data Analysis': 'Análise de Dados',
+                    'Data Visualization': 'Visualização de Dados',
+                    'Data Cleaning': 'Limpeza de Dados',
+                    'Accessibility': 'Acessibilidade',
+                    'Code Structure': 'Estrutura de Código',
+                    'Computational Thinking': 'Pensamento Computacional',
+                    'Data Manipulation': 'Manipulação de Dados',
+                    'Web Frameworks': 'Frameworks Web',
+                    'Backend Development': 'Desenvolvimento Backend',
+                    'Database Integration': 'Integração com Banco de Dados',
+                    'Testing': 'Testes',
+                    'Deployment': 'Deploy',
+                    'ECMAScript Standards': 'Padrões ECMAScript',
+                    'DOM Manipulation': 'Manipulação do DOM',
+                    'Interactive Pages': 'Páginas Interativas',
+                    'Modern Operators': 'Operadores Modernos',
+                    'Form Handling': 'Manipulação de Formulários',
+                    'Math Functions': 'Funções Matemáticas',
+                    'HTML Integration': 'Integração com HTML',
+                    'String Functions': 'Funções de Texto',
+                    'OOP Principles': 'Princípios de POO',
+                    'Inheritance': 'Herança',
+                    'Polymorphism': 'Polimorfismo',
+                    'Encapsulation': 'Encapsulamento',
+                    'Arrays': 'Vetores',
+                    'Loops': 'Laços',
+                    'Classes': 'Classes'
+                }
+            },
+            es: {
+                months: {
+                    January: 'Enero', February: 'Febrero', March: 'Marzo',
+                    April: 'Abril', May: 'Mayo', June: 'Junio', July: 'Julio',
+                    August: 'Agosto', September: 'Septiembre', October: 'Octubre',
+                    November: 'Noviembre', December: 'Diciembre'
+                },
+                categories: {
+                    development: 'Desarrollo', design: 'Diseño', web3: 'Web3',
+                    language: 'Idiomas', fullstack: 'Full Stack', management: 'Gestión'
+                },
+                hours: 'horas',
+                description: subtitle => `Curso de ${subtitle} con fundamentos, conceptos esenciales, aplicación práctica y buenas prácticas profesionales.`,
+                terms: {
+                    'Javascript Web and Terminal': 'JavaScript Web y Terminal',
+                    'HTML & CSS Practice': 'Práctica de HTML y CSS',
+                    'Frontend Framework': 'Framework Frontend',
+                    'Python Developer': 'Desarrollador Python',
+                    'Coding for Data': 'Programación para Datos',
+                    'SQL Database': 'Base de Datos SQL',
+                    'Web Development': 'Desarrollo Web',
+                    'React Native Apps': 'Aplicaciones React Native',
+                    'CSS Fundamentals': 'Fundamentos de CSS',
+                    'SQL Basics': 'Fundamentos de SQL',
+                    'JavaScript Basics': 'Fundamentos de JavaScript',
+                    'PHP Basic': 'PHP Básico',
+                    'PHP Development': 'Desarrollo PHP',
+                    'Object Oriented Programming': 'Programación Orientada a Objetos',
+                    'Object-Oriented Programming': 'Programación Orientada a Objetos',
+                    'Professional Python Development': 'Desarrollo Profesional en Python',
+                    'Full Stack Web Development': 'Desarrollo Web Full Stack',
+                    'Advanced Database Management': 'Gestión Avanzada de Bases de Datos',
+                    'Database Management': 'Gestión de Bases de Datos',
+                    'Database Design': 'Diseño de Bases de Datos',
+                    'Document Processing': 'Procesamiento de Documentos',
+                    'Spreadsheet Management': 'Gestión de Hojas de Cálculo',
+                    'Programming Fundamentals': 'Fundamentos de Programación',
+                    'Programming Concepts': 'Conceptos de Programación',
+                    'Programming Logic': 'Lógica de Programación',
+                    'Python Programming Basics': 'Fundamentos de Programación en Python',
+                    'Introduction to Programming': 'Introducción a la Programación',
+                    'Introduction to Python': 'Introducción a Python',
+                    'Frontend Development': 'Desarrollo Frontend',
+                    'Complete Frontend Skills': 'Habilidades Completas de Frontend',
+                    'Advanced JavaScript Concepts': 'Conceptos Avanzados de JavaScript',
+                    'Advanced Python Programming': 'Programación Avanzada en Python',
+                    'Advanced CSS Styling': 'Estilos CSS Avanzados',
+                    'Advanced Structures': 'Estructuras Avanzadas',
+                    'Data Structures': 'Estructuras de Datos',
+                    'Data Science Programming': 'Programación para Ciencia de Datos',
+                    'Styling Web Pages': 'Estilos de Páginas Web',
+                    'Web Structure & Semantics': 'Estructura Web y Semántica',
+                    'Web development Fundamentals': 'Fundamentos de Desarrollo Web',
+                    'HTML Fundamentals': 'Fundamentos de HTML',
+                    'PHP Fundamentals': 'Fundamentos de PHP',
+                    'Python Fundamentals': 'Fundamentos de Python',
+                    'Linux Fundamentals': 'Fundamentos de Linux',
+                    'Building Mobile Apps': 'Creación de Aplicaciones Móviles',
+                    'Menu and Navigation': 'Menú y Navegación',
+                    'Agile Project Management': 'Gestión Ágil de Proyectos',
+                    'Leadership in Scrum': 'Liderazgo en Scrum',
+                    'Running Agile Projects': 'Ejecución de Proyectos Ágiles',
+                    'Planning with Agile': 'Planificación Ágil',
+                    'Running Projects with Agile': 'Ejecución de Proyectos con Agilidad',
+                    'Review, retrospective and close projects with agile': 'Revisión, retrospectiva y cierre de proyectos ágiles',
+                    'Engaging People': 'Participación de Personas',
+                    'Deep Dive into JS': 'Profundización en JavaScript',
+                    'Types and Variables': 'Tipos y Variables',
+                    'Database Queries': 'Consultas de Bases de Datos',
+                    'Web Projects': 'Proyectos Web',
+                    'Data Modeling': 'Modelado de Datos',
+                    'Communication Skills': 'Habilidades de Comunicación',
+                    'Algorithm': 'Algoritmo',
+                    'HTML Basis': 'Fundamentos de HTML',
+                    'JavaScript Exploring': 'Explorando JavaScript',
+                    'JavaScript Functions': 'Funciones JavaScript',
+                    'Python Module': 'Módulo Python',
+                    'Scrum Part': 'Scrum Parte',
+                    'for Beginners': 'para Principiantes',
+                    'Fundamentals': 'Fundamentos',
+                    'Basics': 'Básico',
+                    'Intermediate': 'Intermedio',
+                    'Advanced': 'Avanzado',
+                    'Development': 'Desarrollo',
+                    'Management': 'Gestión',
+                    'Navigation': 'Navegación',
+                    'Functions': 'Funciones',
+                    'Variables': 'Variables',
+                    'Data Types': 'Tipos de Datos',
+                    'Control Flow': 'Flujo de Control',
+                    'Control Structures': 'Estructuras de Control',
+                    'Problem Solving': 'Resolución de Problemas',
+                    'Responsive Design': 'Diseño Responsivo',
+                    'Best Practices': 'Buenas Prácticas',
+                    'File Management': 'Gestión de Archivos',
+                    'System Configuration': 'Configuración del Sistema',
+                    'Package Installation': 'Instalación de Paquetes',
+                    'Terminal Commands': 'Comandos de Terminal',
+                    'Document Formatting': 'Formato de Documentos',
+                    'Table of Contents': 'Índice',
+                    'Decision Structures': 'Estructuras de Decisión',
+                    'Semantic Tags': 'Etiquetas Semánticas',
+                    'Semantic Elements': 'Elementos Semánticos',
+                    'Aggregate Functions': 'Funciones Agregadas',
+                    'State Management': 'Gestión de Estado',
+                    'API Integration': 'Integración con API',
+                    'Scope': 'Ámbito',
+                    'Relationships': 'Relaciones',
+                    'Public Speaking': 'Oratoria',
+                    'Team Collaboration': 'Colaboración en Equipo',
+                    'Team Management': 'Gestión de Equipo',
+                    'Team Coordination': 'Coordinación de Equipo',
+                    'Project Management': 'Gestión de Proyectos',
+                    'Project Execution': 'Ejecución de Proyectos',
+                    'Project Closure': 'Cierre de Proyectos',
+                    'Progress Tracking': 'Seguimiento del Progreso',
+                    'Continuous Improvement': 'Mejora Continua',
+                    'Data Analysis': 'Análisis de Datos',
+                    'Data Visualization': 'Visualización de Datos',
+                    'Data Cleaning': 'Limpieza de Datos',
+                    'Accessibility': 'Accesibilidad',
+                    'Code Structure': 'Estructura del Código',
+                    'Computational Thinking': 'Pensamiento Computacional',
+                    'Data Manipulation': 'Manipulación de Datos',
+                    'Web Frameworks': 'Frameworks Web',
+                    'Backend Development': 'Desarrollo Backend',
+                    'Database Integration': 'Integración con Base de Datos',
+                    'Testing': 'Pruebas',
+                    'Deployment': 'Despliegue',
+                    'ECMAScript Standards': 'Estándares ECMAScript',
+                    'DOM Manipulation': 'Manipulación del DOM',
+                    'Interactive Pages': 'Páginas Interactivas',
+                    'Modern Operators': 'Operadores Modernos',
+                    'Form Handling': 'Gestión de Formularios',
+                    'Math Functions': 'Funciones Matemáticas',
+                    'HTML Integration': 'Integración con HTML',
+                    'String Functions': 'Funciones de Texto',
+                    'OOP Principles': 'Principios de POO',
+                    'Inheritance': 'Herencia',
+                    'Polymorphism': 'Polimorfismo',
+                    'Encapsulation': 'Encapsulación',
+                    'Arrays': 'Arreglos',
+                    'Loops': 'Bucles',
+                    'Classes': 'Clases'
+                }
             }
-        }
-        // ====== CONFIGURAÇÃO E DADOS ======
-        const CONFIG = {
-            certificatesPerPage: 12,
-            animationDelay: 100
         };
-
-        const certificatesData = [
+const certificatesData = [
             {
                 id: 1,
                 title: "Javascript",
@@ -820,912 +890,34 @@
                 description: "Python fundamentals course covering basic syntax, data structures, control flow, and object-oriented programming concepts."
             },
         ];
-
-        // ====== LOCALIZAÇÃO DOS DADOS DINÂMICOS ======
-        const certificateLocale = {
-            pt: {
-                months: {
-                    January: 'Janeiro', February: 'Fevereiro', March: 'Março',
-                    April: 'Abril', May: 'Maio', June: 'Junho', July: 'Julho',
-                    August: 'Agosto', September: 'Setembro', October: 'Outubro',
-                    November: 'Novembro', December: 'Dezembro'
-                },
-                categories: {
-                    development: 'Desenvolvimento', design: 'Design', web3: 'Web3',
-                    language: 'Idiomas', fullstack: 'Full Stack', management: 'Gestão'
-                },
-                hours: 'horas',
-                description: subtitle => `Curso de ${subtitle} com fundamentos, conceitos essenciais, aplicação prática e boas práticas profissionais.`,
-                terms: {
-                    'Javascript Web and Terminal': 'JavaScript Web e Terminal',
-                    'HTML & CSS Practice': 'Prática de HTML e CSS',
-                    'Frontend Framework': 'Framework Frontend',
-                    'Python Developer': 'Desenvolvedor Python',
-                    'Coding for Data': 'Programação para Dados',
-                    'SQL Database': 'Banco de Dados SQL',
-                    'Web Development': 'Desenvolvimento Web',
-                    'React Native Apps': 'Aplicativos React Native',
-                    'CSS Fundamentals': 'Fundamentos de CSS',
-                    'SQL Basics': 'Fundamentos de SQL',
-                    'JavaScript Basics': 'Fundamentos de JavaScript',
-                    'PHP Basic': 'PHP Básico',
-                    'PHP Development': 'Desenvolvimento PHP',
-                    'Object Oriented Programming': 'Programação Orientada a Objetos',
-                    'Object-Oriented Programming': 'Programação Orientada a Objetos',
-                    'Professional Python Development': 'Desenvolvimento Profissional em Python',
-                    'Full Stack Web Development': 'Desenvolvimento Web Full Stack',
-                    'Advanced Database Management': 'Gerenciamento Avançado de Banco de Dados',
-                    'Database Management': 'Gerenciamento de Banco de Dados',
-                    'Database Design': 'Design de Banco de Dados',
-                    'Document Processing': 'Processamento de Documentos',
-                    'Spreadsheet Management': 'Gerenciamento de Planilhas',
-                    'Programming Fundamentals': 'Fundamentos de Programação',
-                    'Programming Concepts': 'Conceitos de Programação',
-                    'Programming Logic': 'Lógica de Programação',
-                    'Python Programming Basics': 'Fundamentos de Programação em Python',
-                    'Introduction to Programming': 'Introdução à Programação',
-                    'Introduction to Python': 'Introdução ao Python',
-                    'Frontend Development': 'Desenvolvimento Frontend',
-                    'Complete Frontend Skills': 'Competências Completas de Frontend',
-                    'Advanced JavaScript Concepts': 'Conceitos Avançados de JavaScript',
-                    'Advanced Python Programming': 'Programação Avançada em Python',
-                    'Advanced CSS Styling': 'Estilização CSS Avançada',
-                    'Advanced Structures': 'Estruturas Avançadas',
-                    'Data Structures': 'Estruturas de Dados',
-                    'Data Science Programming': 'Programação para Ciência de Dados',
-                    'Styling Web Pages': 'Estilização de Páginas Web',
-                    'Web Structure & Semantics': 'Estrutura Web e Semântica',
-                    'Web development Fundamentals': 'Fundamentos de Desenvolvimento Web',
-                    'HTML Fundamentals': 'Fundamentos de HTML',
-                    'PHP Fundamentals': 'Fundamentos de PHP',
-                    'Python Fundamentals': 'Fundamentos de Python',
-                    'Linux Fundamentals': 'Fundamentos de Linux',
-                    'Building Mobile Apps': 'Criação de Aplicativos Mobile',
-                    'Menu and Navigation': 'Menu e Navegação',
-                    'Agile Project Management': 'Gerenciamento Ágil de Projetos',
-                    'Leadership in Scrum': 'Liderança no Scrum',
-                    'Running Agile Projects': 'Execução de Projetos Ágeis',
-                    'Planning with Agile': 'Planejamento Ágil',
-                    'Running Projects with Agile': 'Execução de Projetos com Agilidade',
-                    'Review, retrospective and close projects with agile': 'Revisão, retrospectiva e encerramento de projetos ágeis',
-                    'Engaging People': 'Engajamento de Pessoas',
-                    'Deep Dive into JS': 'Aprofundamento em JavaScript',
-                    'Types and Variables': 'Tipos e Variáveis',
-                    'Database Queries': 'Consultas em Banco de Dados',
-                    'Web Projects': 'Projetos Web',
-                    'Data Modeling': 'Modelagem de Dados',
-                    'Communication Skills': 'Habilidades de Comunicação',
-                    'Algorithm': 'Algoritmo',
-                    'HTML Basis': 'Fundamentos de HTML',
-                    'JavaScript Exploring': 'Explorando JavaScript',
-                    'JavaScript Functions': 'Funções JavaScript',
-                    'Python Module': 'Módulo Python',
-                    'Scrum Part': 'Scrum Parte',
-                    'for Beginners': 'para Iniciantes',
-                    'Fundamentals': 'Fundamentos',
-                    'Basics': 'Básico',
-                    'Intermediate': 'Intermediário',
-                    'Advanced': 'Avançado',
-                    'Development': 'Desenvolvimento',
-                    'Management': 'Gerenciamento',
-                    'Navigation': 'Navegação',
-                    'Functions': 'Funções',
-                    'Variables': 'Variáveis',
-                    'Data Types': 'Tipos de Dados',
-                    'Control Flow': 'Fluxo de Controle',
-                    'Control Structures': 'Estruturas de Controle',
-                    'Problem Solving': 'Resolução de Problemas',
-                    'Responsive Design': 'Design Responsivo',
-                    'Best Practices': 'Boas Práticas',
-                    'File Management': 'Gerenciamento de Arquivos',
-                    'System Configuration': 'Configuração do Sistema',
-                    'Package Installation': 'Instalação de Pacotes',
-                    'Terminal Commands': 'Comandos de Terminal',
-                    'Document Formatting': 'Formatação de Documentos',
-                    'Table of Contents': 'Sumário',
-                    'Decision Structures': 'Estruturas de Decisão',
-                    'Semantic Tags': 'Tags Semânticas',
-                    'Semantic Elements': 'Elementos Semânticos',
-                    'Aggregate Functions': 'Funções Agregadas',
-                    'State Management': 'Gerenciamento de Estado',
-                    'API Integration': 'Integração com API',
-                    'Scope': 'Escopo',
-                    'Relationships': 'Relacionamentos',
-                    'Public Speaking': 'Oratória',
-                    'Team Collaboration': 'Colaboração em Equipe',
-                    'Team Management': 'Gerenciamento de Equipe',
-                    'Team Coordination': 'Coordenação de Equipe',
-                    'Project Management': 'Gerenciamento de Projetos',
-                    'Project Execution': 'Execução de Projetos',
-                    'Project Closure': 'Encerramento de Projetos',
-                    'Progress Tracking': 'Acompanhamento de Progresso',
-                    'Continuous Improvement': 'Melhoria Contínua',
-                    'Data Analysis': 'Análise de Dados',
-                    'Data Visualization': 'Visualização de Dados',
-                    'Data Cleaning': 'Limpeza de Dados',
-                    'Accessibility': 'Acessibilidade',
-                    'Code Structure': 'Estrutura de Código',
-                    'Computational Thinking': 'Pensamento Computacional',
-                    'Data Manipulation': 'Manipulação de Dados',
-                    'Web Frameworks': 'Frameworks Web',
-                    'Backend Development': 'Desenvolvimento Backend',
-                    'Database Integration': 'Integração com Banco de Dados',
-                    'Testing': 'Testes',
-                    'Deployment': 'Deploy',
-                    'ECMAScript Standards': 'Padrões ECMAScript',
-                    'DOM Manipulation': 'Manipulação do DOM',
-                    'Interactive Pages': 'Páginas Interativas',
-                    'Modern Operators': 'Operadores Modernos',
-                    'Form Handling': 'Manipulação de Formulários',
-                    'Math Functions': 'Funções Matemáticas',
-                    'HTML Integration': 'Integração com HTML',
-                    'String Functions': 'Funções de Texto',
-                    'OOP Principles': 'Princípios de POO',
-                    'Inheritance': 'Herança',
-                    'Polymorphism': 'Polimorfismo',
-                    'Encapsulation': 'Encapsulamento',
-                    'Arrays': 'Vetores',
-                    'Loops': 'Laços',
-                    'Classes': 'Classes'
-                }
-            },
-            es: {
-                months: {
-                    January: 'Enero', February: 'Febrero', March: 'Marzo',
-                    April: 'Abril', May: 'Mayo', June: 'Junio', July: 'Julio',
-                    August: 'Agosto', September: 'Septiembre', October: 'Octubre',
-                    November: 'Noviembre', December: 'Diciembre'
-                },
-                categories: {
-                    development: 'Desarrollo', design: 'Diseño', web3: 'Web3',
-                    language: 'Idiomas', fullstack: 'Full Stack', management: 'Gestión'
-                },
-                hours: 'horas',
-                description: subtitle => `Curso de ${subtitle} con fundamentos, conceptos esenciales, aplicación práctica y buenas prácticas profesionales.`,
-                terms: {
-                    'Javascript Web and Terminal': 'JavaScript Web y Terminal',
-                    'HTML & CSS Practice': 'Práctica de HTML y CSS',
-                    'Frontend Framework': 'Framework Frontend',
-                    'Python Developer': 'Desarrollador Python',
-                    'Coding for Data': 'Programación para Datos',
-                    'SQL Database': 'Base de Datos SQL',
-                    'Web Development': 'Desarrollo Web',
-                    'React Native Apps': 'Aplicaciones React Native',
-                    'CSS Fundamentals': 'Fundamentos de CSS',
-                    'SQL Basics': 'Fundamentos de SQL',
-                    'JavaScript Basics': 'Fundamentos de JavaScript',
-                    'PHP Basic': 'PHP Básico',
-                    'PHP Development': 'Desarrollo PHP',
-                    'Object Oriented Programming': 'Programación Orientada a Objetos',
-                    'Object-Oriented Programming': 'Programación Orientada a Objetos',
-                    'Professional Python Development': 'Desarrollo Profesional en Python',
-                    'Full Stack Web Development': 'Desarrollo Web Full Stack',
-                    'Advanced Database Management': 'Gestión Avanzada de Bases de Datos',
-                    'Database Management': 'Gestión de Bases de Datos',
-                    'Database Design': 'Diseño de Bases de Datos',
-                    'Document Processing': 'Procesamiento de Documentos',
-                    'Spreadsheet Management': 'Gestión de Hojas de Cálculo',
-                    'Programming Fundamentals': 'Fundamentos de Programación',
-                    'Programming Concepts': 'Conceptos de Programación',
-                    'Programming Logic': 'Lógica de Programación',
-                    'Python Programming Basics': 'Fundamentos de Programación en Python',
-                    'Introduction to Programming': 'Introducción a la Programación',
-                    'Introduction to Python': 'Introducción a Python',
-                    'Frontend Development': 'Desarrollo Frontend',
-                    'Complete Frontend Skills': 'Habilidades Completas de Frontend',
-                    'Advanced JavaScript Concepts': 'Conceptos Avanzados de JavaScript',
-                    'Advanced Python Programming': 'Programación Avanzada en Python',
-                    'Advanced CSS Styling': 'Estilos CSS Avanzados',
-                    'Advanced Structures': 'Estructuras Avanzadas',
-                    'Data Structures': 'Estructuras de Datos',
-                    'Data Science Programming': 'Programación para Ciencia de Datos',
-                    'Styling Web Pages': 'Estilos de Páginas Web',
-                    'Web Structure & Semantics': 'Estructura Web y Semántica',
-                    'Web development Fundamentals': 'Fundamentos de Desarrollo Web',
-                    'HTML Fundamentals': 'Fundamentos de HTML',
-                    'PHP Fundamentals': 'Fundamentos de PHP',
-                    'Python Fundamentals': 'Fundamentos de Python',
-                    'Linux Fundamentals': 'Fundamentos de Linux',
-                    'Building Mobile Apps': 'Creación de Aplicaciones Móviles',
-                    'Menu and Navigation': 'Menú y Navegación',
-                    'Agile Project Management': 'Gestión Ágil de Proyectos',
-                    'Leadership in Scrum': 'Liderazgo en Scrum',
-                    'Running Agile Projects': 'Ejecución de Proyectos Ágiles',
-                    'Planning with Agile': 'Planificación Ágil',
-                    'Running Projects with Agile': 'Ejecución de Proyectos con Agilidad',
-                    'Review, retrospective and close projects with agile': 'Revisión, retrospectiva y cierre de proyectos ágiles',
-                    'Engaging People': 'Participación de Personas',
-                    'Deep Dive into JS': 'Profundización en JavaScript',
-                    'Types and Variables': 'Tipos y Variables',
-                    'Database Queries': 'Consultas de Bases de Datos',
-                    'Web Projects': 'Proyectos Web',
-                    'Data Modeling': 'Modelado de Datos',
-                    'Communication Skills': 'Habilidades de Comunicación',
-                    'Algorithm': 'Algoritmo',
-                    'HTML Basis': 'Fundamentos de HTML',
-                    'JavaScript Exploring': 'Explorando JavaScript',
-                    'JavaScript Functions': 'Funciones JavaScript',
-                    'Python Module': 'Módulo Python',
-                    'Scrum Part': 'Scrum Parte',
-                    'for Beginners': 'para Principiantes',
-                    'Fundamentals': 'Fundamentos',
-                    'Basics': 'Básico',
-                    'Intermediate': 'Intermedio',
-                    'Advanced': 'Avanzado',
-                    'Development': 'Desarrollo',
-                    'Management': 'Gestión',
-                    'Navigation': 'Navegación',
-                    'Functions': 'Funciones',
-                    'Variables': 'Variables',
-                    'Data Types': 'Tipos de Datos',
-                    'Control Flow': 'Flujo de Control',
-                    'Control Structures': 'Estructuras de Control',
-                    'Problem Solving': 'Resolución de Problemas',
-                    'Responsive Design': 'Diseño Responsivo',
-                    'Best Practices': 'Buenas Prácticas',
-                    'File Management': 'Gestión de Archivos',
-                    'System Configuration': 'Configuración del Sistema',
-                    'Package Installation': 'Instalación de Paquetes',
-                    'Terminal Commands': 'Comandos de Terminal',
-                    'Document Formatting': 'Formato de Documentos',
-                    'Table of Contents': 'Índice',
-                    'Decision Structures': 'Estructuras de Decisión',
-                    'Semantic Tags': 'Etiquetas Semánticas',
-                    'Semantic Elements': 'Elementos Semánticos',
-                    'Aggregate Functions': 'Funciones Agregadas',
-                    'State Management': 'Gestión de Estado',
-                    'API Integration': 'Integración con API',
-                    'Scope': 'Ámbito',
-                    'Relationships': 'Relaciones',
-                    'Public Speaking': 'Oratoria',
-                    'Team Collaboration': 'Colaboración en Equipo',
-                    'Team Management': 'Gestión de Equipo',
-                    'Team Coordination': 'Coordinación de Equipo',
-                    'Project Management': 'Gestión de Proyectos',
-                    'Project Execution': 'Ejecución de Proyectos',
-                    'Project Closure': 'Cierre de Proyectos',
-                    'Progress Tracking': 'Seguimiento del Progreso',
-                    'Continuous Improvement': 'Mejora Continua',
-                    'Data Analysis': 'Análisis de Datos',
-                    'Data Visualization': 'Visualización de Datos',
-                    'Data Cleaning': 'Limpieza de Datos',
-                    'Accessibility': 'Accesibilidad',
-                    'Code Structure': 'Estructura del Código',
-                    'Computational Thinking': 'Pensamiento Computacional',
-                    'Data Manipulation': 'Manipulación de Datos',
-                    'Web Frameworks': 'Frameworks Web',
-                    'Backend Development': 'Desarrollo Backend',
-                    'Database Integration': 'Integración con Base de Datos',
-                    'Testing': 'Pruebas',
-                    'Deployment': 'Despliegue',
-                    'ECMAScript Standards': 'Estándares ECMAScript',
-                    'DOM Manipulation': 'Manipulación del DOM',
-                    'Interactive Pages': 'Páginas Interactivas',
-                    'Modern Operators': 'Operadores Modernos',
-                    'Form Handling': 'Gestión de Formularios',
-                    'Math Functions': 'Funciones Matemáticas',
-                    'HTML Integration': 'Integración con HTML',
-                    'String Functions': 'Funciones de Texto',
-                    'OOP Principles': 'Principios de POO',
-                    'Inheritance': 'Herencia',
-                    'Polymorphism': 'Polimorfismo',
-                    'Encapsulation': 'Encapsulación',
-                    'Arrays': 'Arreglos',
-                    'Loops': 'Bucles',
-                    'Classes': 'Clases'
-                }
-            }
-        };
-
-        function getPortfolioLanguage() {
-            const language = localStorage.getItem('portfolio-lang') || 'pt';
-            return ['pt', 'en', 'es'].includes(language) ? language : 'pt';
-        }
-
-        function getCertificateUi() {
-            return translations[getPortfolioLanguage()] || translations.pt;
-        }
-
-        function translateCertificateText(value, language) {
-            if (language === 'en' || !value) return value;
-            const terms = certificateLocale[language].terms;
-
-            return Object.keys(terms)
-                .sort((a, b) => b.length - a.length)
-                .reduce((translated, term) => translated.replaceAll(term, terms[term]), value);
-        }
-
-        function localizeCertificate(certificate) {
-            const language = getPortfolioLanguage();
-            if (language === 'en') {
-                return {
-                    ...certificate,
-                    typeLabel: certificate.type.charAt(0).toUpperCase() + certificate.type.slice(1)
-                };
-            }
-
-            const locale = certificateLocale[language];
-            const skills = certificate.skills.map(skill => translateCertificateText(skill, language));
-            const subtitle = translateCertificateText(certificate.subtitle, language);
-            const date = Object.entries(locale.months).reduce(
-                (localizedDate, [month, translatedMonth]) => localizedDate.replace(month, translatedMonth),
-                certificate.date
-            );
-            const hours = certificate.duration.match(/\d+/)?.[0] || certificate.duration;
-
-            return {
-                ...certificate,
-                title: translateCertificateText(certificate.title, language),
-                subtitle,
-                date,
-                duration: `${hours} ${locale.hours}`,
-                skills,
-                description: locale.description(subtitle, skills),
-                typeLabel: locale.categories[certificate.type] || certificate.type
-            };
-        }
-
-        // ====== ESTADO GLOBAL ======
-        const AppState = {
-            currentPage: 1,
-            currentFilter: 'all',
-            searchQuery: '',
-            filteredData: [...certificatesData]
-        };
-
-        // ====== UTILITÁRIOS ======
-        const Utils = {
-            debounce(func, wait) {
-                let timeout;
-                return function executedFunction(...args) {
-                    clearTimeout(timeout);
-                    timeout = setTimeout(() => func.apply(this, args), wait);
-                };
-            },
-
-            sanitizeHTML(str) {
-                const temp = document.createElement('div');
-                temp.textContent = str;
-                return temp.innerHTML;
-            },
-
-            showNotification(message, type = 'info') {
-                const notification = document.createElement('div');
-                notification.className = `notification notification-${type}`;
-                notification.textContent = message;
-                document.body.appendChild(notification);
-                
-                setTimeout(() => notification.classList.add('show'), 10);
-                setTimeout(() => {
-                    notification.classList.remove('show');
-                    setTimeout(() => notification.remove(), 300);
-                }, 3000);
-            },
-
-            scrollToTop() {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            }
-        };
-
-        // ====== GERENCIAMENTO DE FILTROS ======
-        const FilterManager = {
-            getFilterCounts() {
-                const counts = { all: certificatesData.length };
-                const types = [...new Set(certificatesData.map(cert => cert.type))];
-                
-                types.forEach(type => {
-                    counts[type] = certificatesData.filter(cert => cert.type === type).length;
-                });
-                
-                return counts;
-            },
-
-            renderFilters() {
-                const container = document.getElementById('filters-container');
-                const counts = this.getFilterCounts();
-                
-                const filterIcons = {
-                    all: 'fa-globe',
-                    development: 'fa-code',
-                    design: 'fa-palette',
-                    web3: 'fa-cube',
-                    language: 'fa-language',
-                    fullstack: 'fa-layer-group',
-                    management: 'fa-tasks'
-                };
-
-                const lang = getPortfolioLanguage();
-                const t = getCertificateUi();
-                const localizedCategories = certificateLocale[lang]?.categories || {};
-                const filterLabels = {
-                    all: t.cert_filter_all || 'All',
-                    development: localizedCategories.development || t.cert_filter_dev || 'Development',
-                    design: localizedCategories.design || 'Design',
-                    web3: localizedCategories.web3 || 'Web3',
-                    language: localizedCategories.language || 'Languages',
-                    fullstack: localizedCategories.fullstack || 'Full Stack',
-                    management: localizedCategories.management || t.cert_filter_mgmt || 'Management'
-                };
-
-                container.innerHTML = '';
-                Object.keys(counts).forEach(filter => {
-                    const btn = document.createElement('div');
-                    btn.className = `filter-btn ${filter === AppState.currentFilter ? 'active' : ''}`;
-                    btn.dataset.filter = filter;
-                    btn.innerHTML = `
-                        <i class="fas ${filterIcons[filter] || 'fa-tag'}"></i>
-                        ${filterLabels[filter] || filter.charAt(0).toUpperCase() + filter.slice(1)}
-                        <span class="filter-count">${counts[filter]}</span>
-                    `;
-                    container.appendChild(btn);
-                });
-            },
-
-            applyFilters() {
-                let data = [...certificatesData];
-
-                // Aplicar filtro de categoria
-                if (AppState.currentFilter !== 'all') {
-                    data = data.filter(cert => cert.type === AppState.currentFilter);
-                }
-
-                // Aplicar busca
-                if (AppState.searchQuery.trim()) {
-                    const query = AppState.searchQuery.toLowerCase();
-                    data = data.filter(cert => {
-                        const localized = localizeCertificate(cert);
-                        return localized.title.toLowerCase().includes(query) ||
-                            localized.description.toLowerCase().includes(query) ||
-                            localized.skills.some(skill => skill.toLowerCase().includes(query)) ||
-                            localized.issuer.toLowerCase().includes(query);
-                    });
-                }
-
-                AppState.filteredData = data;
-                AppState.currentPage = 1;
-            }
-        };
-
-        // ====== RENDERIZAÇÃO DE CERTIFICADOS ======
-        const CertificateRenderer = {
-            render() {
-                const container = document.getElementById('certificates-container');
-                const totalPages = Math.ceil(AppState.filteredData.length / CONFIG.certificatesPerPage);
-                const startIndex = (AppState.currentPage - 1) * CONFIG.certificatesPerPage;
-                const endIndex = startIndex + CONFIG.certificatesPerPage;
-                const pageCertificates = AppState.filteredData.slice(startIndex, endIndex);
-                
-                container.innerHTML = '';
-                
-                if (pageCertificates.length === 0) {
-                    container.innerHTML = `
-                        <div style="grid-column: 1/-1; text-align: center; padding: 60px 20px; color: #8888aa;">
-                            <i class="fas fa-search" style="font-size: 3rem; margin-bottom: 20px; opacity: 0.3;"></i>
-                            <p style="font-size: 1.2rem;">${getCertificateUi().cert_no_results || 'No certificates found matching your criteria'}</p>
-                        </div>
-                    `;
-                    this.updateResultsCount(0, 0);
-                    PaginationManager.render(0);
-                    return;
-                }
-                
-                pageCertificates.forEach((cert, index) => {
-                    const card = this.createCard(cert, index);
-                    container.appendChild(card);
-                });
-                
-                this.updateResultsCount(startIndex + 1, Math.min(endIndex, AppState.filteredData.length));
-                PaginationManager.render(totalPages);
-            },
-
-            createCard(certificate, index) {
-                const localized = localizeCertificate(certificate);
-                const t = getCertificateUi();
-                const card = document.createElement('div');
-                card.className = 'certificate-card fade-in';
-                card.style.animationDelay = `${index * 0.1}s`;
-                
-                const safeTitle = Utils.sanitizeHTML(localized.title);
-                const safeDescription = Utils.sanitizeHTML(localized.description);
-                
-                card.innerHTML = `
-                    <div class="certificate-image">
-                        <img loading="lazy" src="${certificate.image}" alt="${safeTitle}">
-                        <div class="certificate-overlay"></div>
-                        <div class="certificate-badge">
-                            <i class="fas fa-certificate"></i>
-                            ${Utils.sanitizeHTML(localized.typeLabel)}
-                        </div>
-                    </div>
-                    <div class="certificate-content">
-                        <h3 class="certificate-title">${safeTitle}</h3>
-                        <div class="certificate-issuer">
-                            <i class="fas fa-university"></i>
-                            ${Utils.sanitizeHTML(localized.issuer)}
-                        </div>
-                        <p class="certificate-description">${safeDescription}</p>
-                        <div class="certificate-meta">
-                            <div class="certificate-date">
-                                <i class="far fa-calendar"></i>
-                                ${Utils.sanitizeHTML(localized.date)}
-                            </div>
-                            <div class="certificate-duration">
-                                <i class="far fa-clock"></i>
-                                ${Utils.sanitizeHTML(localized.duration)}
-                            </div>
-                        </div>
-                        <div class="certificate-actions">
-                            <button class="action-btn view-btn" data-id="${certificate.id}">
-                                <i class="fas fa-eye"></i> ${t.cert_view || 'View'}
-                            </button>
-                            <button class="action-btn collectible-trigger" data-id="${certificate.id}">
-                                <i class="fas fa-sparkles"></i> Ver Card Animado
-                            </button>
-                        </div>
-                    </div>
-                `;
-                
-                return card;
-            },
-
-            updateResultsCount(start, end) {
-                const resultsCount = document.getElementById('results-count');
-                const total = AppState.filteredData.length;
-                const t = getCertificateUi();
-                const showing = t.cert_showing_count || 'Showing';
-                const of = t.cert_of || 'of';
-                const certs = t.cert_certificates || 'certificates';
-                resultsCount.textContent = `${showing} ${start}-${end} ${of} ${total} ${certs}`;
-                resultsCount.dataset.start = start;
-                resultsCount.dataset.end = end;
-                resultsCount.dataset.total = total;
-            }
-        };
-
-        // ====== PAGINAÇÃO ======
-        const PaginationManager = {
-            render(totalPages) {
-                const container = document.getElementById('pagination-container');
-                container.innerHTML = '';
-                
-                if (totalPages <= 1) return;
-
-                // Botão anterior
-                const prevBtn = this.createButton('<i class="fas fa-chevron-left"></i>', AppState.currentPage === 1, () => this.goToPage(AppState.currentPage - 1));
-                container.appendChild(prevBtn);
-
-                // Botões de página
-                const maxButtons = 5;
-                let startPage = Math.max(1, AppState.currentPage - Math.floor(maxButtons / 2));
-                let endPage = Math.min(totalPages, startPage + maxButtons - 1);
-
-                if (endPage - startPage < maxButtons - 1) {
-                    startPage = Math.max(1, endPage - maxButtons + 1);
-                }
-
-                for (let i = startPage; i <= endPage; i++) {
-                    const btn = this.createButton(i, false, () => this.goToPage(i), AppState.currentPage === i);
-                    container.appendChild(btn);
-                }
-
-                // Botão próximo
-                const nextBtn = this.createButton('<i class="fas fa-chevron-right"></i>', AppState.currentPage === totalPages, () => this.goToPage(AppState.currentPage + 1));
-                container.appendChild(nextBtn);
-
-                // Info de página
-                const pageInfo = document.createElement('div');
-                pageInfo.className = 'page-info';
-                const t = getCertificateUi();
-                pageInfo.textContent = `${t.cert_page || 'Page'} ${AppState.currentPage} of ${totalPages}`;
-                container.appendChild(pageInfo);
-            },
-
-            createButton(content, disabled, onClick, active = false) {
-                const btn = document.createElement('button');
-                btn.className = `pagination-btn ${disabled ? 'disabled' : ''} ${active ? 'active' : ''}`;
-                btn.innerHTML = content;
-                if (!disabled) btn.onclick = onClick;
-                return btn;
-            },
-
-            goToPage(page) {
-                AppState.currentPage = page;
-                CertificateRenderer.render();
-                window.scrollTo({
-                    top: document.getElementById('certificates').offsetTop - 100,
-                    behavior: 'smooth'
-                });
-            }
-        };
-
-        // ====== MODAL ======
-        const ModalManager = {
-            activeCertificateId: null,
-
-            open(certificateId) {
-                const certificate = certificatesData.find(cert => cert.id === certificateId);
-                if (!certificate) return;
-                const localized = localizeCertificate(certificate);
-                const t = getCertificateUi();
-                this.activeCertificateId = certificateId;
-                
-                document.getElementById('modal-title').textContent = localized.title;
-                document.getElementById('modal-subtitle').textContent = localized.subtitle;
-                
-                // Display PDF if available, otherwise show image
-                const pdfElement = document.getElementById('modal-pdf');
-                const imgElement = document.getElementById('modal-image');
-                
-                if (certificate.pdfUrl && certificate.pdfUrl !== '#') {
-                    pdfElement.src = certificate.pdfUrl + '#toolbar=0&navpanes=0&scrollbar=0&page=1&view=FitH';
-                    pdfElement.style.display = 'block';
-                    imgElement.style.display = 'none';
-                } else {
-                    imgElement.src = certificate.image;
-                    imgElement.style.display = 'block';
-                    pdfElement.style.display = 'none';
-                }
-                
-                document.getElementById('modal-issuer').textContent = localized.issuer;
-                document.getElementById('modal-date').textContent = localized.date;
-                document.getElementById('modal-duration').textContent = localized.duration;
-                document.getElementById('modal-id').textContent = `#${certificate.id.toString().padStart(3, '0')}`;
-                document.getElementById('modal-description').textContent = localized.description;
-                
-                const skillsContainer = document.getElementById('modal-skills');
-                skillsContainer.innerHTML = '';
-                localized.skills.forEach(skill => {
-                    const tag = document.createElement('div');
-                    tag.className = 'skill-tag';
-                    tag.innerHTML = `<i class="fas fa-check"></i> ${Utils.sanitizeHTML(skill)}`;
-                    skillsContainer.appendChild(tag);
-                });
-                
-                document.getElementById('modal-download-pdf').innerHTML = `<i class="fas fa-download"></i> ${t.cert_download || 'Download PDF'}`;
-                document.getElementById('modal-download-pdf').onclick = () => this.downloadCertificate(certificate);
-                document.getElementById('modal-card-view').onclick = () => CollectibleViewer.open(certificate);
-                
-                document.getElementById('certificate-modal').style.display = 'flex';
-                document.body.style.overflow = 'hidden';
-            },
-
-            close() {
-                document.getElementById('certificate-modal').style.display = 'none';
-                document.body.style.overflow = 'auto';
-                this.activeCertificateId = null;
-            },
-
-            refresh() {
-                if (this.activeCertificateId !== null) {
-                    this.open(this.activeCertificateId);
-                }
-            },
-
-            downloadCertificate(certificate) {
-                const t = getCertificateUi();
-                try {
-                    if (!certificate.pdfUrl || certificate.pdfUrl === '#') {
-                        Utils.showNotification(t.cert_pdf_unavailable, 'warning');
-                        return;
-                    }
-                    
-                    const link = document.createElement('a');
-                    link.href = certificate.pdfUrl;
-                    link.download = `${certificate.title.replace(/\s+/g, '_')}.pdf`;
-                    link.target = '_blank';
-                    
-                    document.body.appendChild(link);
-                    link.click();
-                    document.body.removeChild(link);
-                    
-                    Utils.showNotification(t.cert_download_started, 'success');
-                } catch (error) {
-                    console.error('Download error:', error);
-                    Utils.showNotification(t.cert_pdf_unavailable, 'error');
-                }
-            },
-
-            shareCertificate(certificate) {
-                const localized = localizeCertificate(certificate);
-                const t = getCertificateUi();
-                const shareData = {
-                    title: localized.title,
-                    text: `${t.cert_share_text} ${localized.title}`,
-                    url: window.location.href
-                };
-
-                if (navigator.share) {
-                    navigator.share(shareData).catch(() => {});
-                } else {
-                    navigator.clipboard.writeText(window.location.href).then(() => {
-                        Utils.showNotification(t.cert_link_copied, 'success');
-                    }).catch(() => Utils.showNotification(t.cert_share_unavailable, 'error'));
-                }
-            }
-        };
-
-        // ====== ANIMATED COLLECTIBLE VIEW ======
-        const CollectibleViewer = {
-            open(certificate) {
-                const localized = localizeCertificate(certificate);
-                const overlay = document.getElementById('collectible-overlay');
-                document.getElementById('collectible-title').textContent = localized.title;
-                document.getElementById('collectible-subtitle').textContent = localized.subtitle;
-                document.getElementById('collectible-issuer').textContent = localized.issuer;
-                document.getElementById('collectible-date').textContent = localized.date;
-                document.getElementById('collectible-duration').textContent = localized.duration;
-                document.getElementById('collectible-index').textContent = String(certificate.id).padStart(3, '0');
-                document.getElementById('collectible-id').textContent = `ID / ${String(certificate.id).padStart(4, '0')}`;
-                const image = document.getElementById('collectible-image');
-                image.src = certificate.image;
-                image.alt = localized.title;
-                const skills = document.getElementById('collectible-skills');
-                skills.innerHTML = localized.skills.slice(0, 5).map(skill => `<span>${Utils.sanitizeHTML(skill)}</span>`).join('');
-                overlay.classList.add('is-open');
-                overlay.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            },
-            close() {
-                const overlay = document.getElementById('collectible-overlay');
-                overlay.classList.remove('is-open');
-                overlay.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = document.getElementById('certificate-modal').style.display === 'flex' ? 'hidden' : '';
-                document.getElementById('collectible-card').style.setProperty('--rx', '0deg');
-                document.getElementById('collectible-card').style.setProperty('--ry', '0deg');
-            },
-            tilt(event) {
-                const card = document.getElementById('collectible-card');
-                const rect = card.getBoundingClientRect();
-                const x = (event.clientX - rect.left) / rect.width;
-                const y = (event.clientY - rect.top) / rect.height;
-                card.style.setProperty('--rx', `${((0.5 - y) * 10).toFixed(2)}deg`);
-                card.style.setProperty('--ry', `${((x - 0.5) * 12).toFixed(2)}deg`);
-                card.style.setProperty('--light-x', `${(x * 100).toFixed(1)}%`);
-                card.style.setProperty('--light-y', `${(y * 100).toFixed(1)}%`);
-            }
-        };
-
-        // ====== EVENT LISTENERS ======
-        function setupEventListeners() {
-            const menuBtn = document.querySelector('#main-header button[class*="md:hidden"]');
-            const mobileMenu = document.querySelector('#main-header .md\\:hidden.mt-4');
-
-            if (menuBtn && mobileMenu) {
-                menuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
-                    menuBtn.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
-                    const icon = menuBtn.querySelector('i');
-
-                    if (mobileMenu.classList.contains('hidden')) {
-                        icon?.classList.remove('fa-times');
-                        icon?.classList.add('fa-bars');
-                    } else {
-                        icon?.classList.remove('fa-bars');
-                        icon?.classList.add('fa-times');
-                    }
-                });
-            }
-
-            // Busca
-            const searchInput = document.getElementById('search-input');
-            searchInput.addEventListener('input', Utils.debounce((e) => {
-                AppState.searchQuery = e.target.value;
-                FilterManager.applyFilters();
-                CertificateRenderer.render();
-            }, 300));
-
-            // Filtros
-            document.getElementById('filters-container').addEventListener('click', (e) => {
-                const filterBtn = e.target.closest('.filter-btn');
-                if (!filterBtn) return;
-                
-                AppState.currentFilter = filterBtn.dataset.filter;
-                FilterManager.applyFilters();
-                FilterManager.renderFilters();
-                CertificateRenderer.render();
-            });
-
-            // Ações dos certificados
-            document.getElementById('certificates-container').addEventListener('click', (e) => {
-                const viewBtn = e.target.closest('.view-btn');
-                const downloadBtn = e.target.closest('.download-btn');
-                const collectibleBtn = e.target.closest('.collectible-trigger');
-                
-                if (viewBtn) {
-                    ModalManager.open(parseInt(viewBtn.dataset.id));
-                } else if (collectibleBtn) {
-                    const cert = certificatesData.find(c => c.id === parseInt(collectibleBtn.dataset.id));
-                    if (cert) CollectibleViewer.open(cert);
-                } else if (downloadBtn) {
-                    const cert = certificatesData.find(c => c.id === parseInt(downloadBtn.dataset.id));
-                    if (cert) ModalManager.downloadCertificate(cert);
-                }
-            });
-
-            // Modal
-            document.getElementById('modal-close').addEventListener('click', () => ModalManager.close());
-            document.getElementById('collectible-close').addEventListener('click', () => CollectibleViewer.close());
-            document.getElementById('collectible-overlay').addEventListener('click', (e) => {
-                if (e.target.id === 'collectible-overlay') CollectibleViewer.close();
-            });
-            const collectibleCard = document.getElementById('collectible-card');
-            collectibleCard.addEventListener('pointermove', (e) => {
-                if (e.pointerType === 'mouse' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) CollectibleViewer.tilt(e);
-            });
-            collectibleCard.addEventListener('pointerleave', () => {
-                collectibleCard.style.setProperty('--rx', '0deg');
-                collectibleCard.style.setProperty('--ry', '0deg');
-            });
-            document.getElementById('certificate-modal').addEventListener('click', (e) => {
-                if (e.target.id === 'certificate-modal') ModalManager.close();
-            });
-
-            // Navegação suave
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    const targetId = this.getAttribute('href');
-                    if (targetId === '#') return;
-                    
-                    const targetElement = document.querySelector(targetId);
-                    if (targetElement) {
-                        targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
-                });
-            });
-
-            // Teclado
-            document.addEventListener('keydown', (e) => {
-                const modal = document.getElementById('certificate-modal');
-                if (e.key === 'Escape') {
-                    if (document.getElementById('collectible-overlay').classList.contains('is-open')) CollectibleViewer.close();
-                    else if (modal.style.display === 'flex') ModalManager.close();
-                }
-            });
-        }
-
-        // ====== EFEITOS FLUIDOS DOS CARDS ======
-        function setupFluidCardEffects() {
-            const grid = document.getElementById('certificates-container');
-            const canUseMotion = window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
-                !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-            if (!grid || !canUseMotion) return;
-
-            grid.addEventListener('mousemove', (event) => {
-                const card = event.target.closest('.certificate-card');
-                if (!card) return;
-
-                const rect = card.getBoundingClientRect();
-                const x = event.clientX - rect.left;
-                const y = event.clientY - rect.top;
-                const rotateY = ((x / rect.width) - 0.5) * 8;
-                const rotateX = (0.5 - (y / rect.height)) * 8;
-
-                card.style.setProperty('--tilt-x', `${rotateX.toFixed(2)}deg`);
-                card.style.setProperty('--tilt-y', `${rotateY.toFixed(2)}deg`);
-                card.style.setProperty('--spot-x', `${((x / rect.width) * 100).toFixed(1)}%`);
-                card.style.setProperty('--spot-y', `${((y / rect.height) * 100).toFixed(1)}%`);
-            });
-
-            grid.addEventListener('mouseleave', () => {
-                grid.querySelectorAll('.certificate-card').forEach((card) => {
-                    card.style.setProperty('--tilt-x', '0deg');
-                    card.style.setProperty('--tilt-y', '0deg');
-                    card.style.setProperty('--spot-x', '50%');
-                    card.style.setProperty('--spot-y', '0%');
-                });
-            });
-        }
-
-        // ====== INICIALIZAÇÃO ======
-        document.addEventListener('DOMContentLoaded', () => {
-            FilterManager.applyFilters();
-            FilterManager.renderFilters();
-            CertificateRenderer.render();
-            setupEventListeners();
-            setupFluidCardEffects();
-        });
-    </script>
-</body>
-</html>
+const CONFIG={perPage:12};
+const ui={pt:{home:'Início',projects:'Projetos',certificates:'Certificados',contact:'Contato',heroKicker:'GABRIEL FELIPE / CERTIFICATE ARCHIVE',heroTitle:'Aprender.<br><em>Construir.</em><br>Repetir.',heroText:'Cada certificado marca uma ideia que saiu do papel. Explore a coleção e abra qualquer conquista como um card digital interativo.',totalLabel:'certificados',motionLabel:'cards interativos',periodLabel:'período',heroSideTitle:'Uma coleção feita para explorar.',heroSideText:'Busque por tema, instituição ou habilidade. Passe o cursor para revelar a película holográfica; toque no card para inclinar no celular.',collectionTitle:'Arquivo de conquistas',collectionText:'44 registros · cursos, competências e desenvolvimento profissional',sortLabel:'ORDEM · ARQUIVO',search:'Buscar certificados, skills, instituições...',all:'Todos',development:'Desenvolvimento',management:'Gestão',design:'Design',web3:'Web3',language:'Idiomas',fullstack:'Full-stack',showing:'Exibindo',of:'de',records:'certificados',noResults:'Nenhum certificado corresponde à busca.',previous:'Anterior',next:'Próxima',page:'Página',detailKicker:'DETALHES DO CERTIFICADO',issuer:'Instituição',date:'Data',duration:'Duração',download:'Baixar PDF',openCard:'Ver card animado',footerCopy:'Conhecimento reunido ao longo de uma jornada de criação e desenvolvimento.',footerExplore:'Explorar',footerSocial:'Social',footerContact:'Contato',footerRights:'Todos os direitos reservados.',skillConstellation:'CONSTELAÇÃO DE HABILIDADES',viewerHint:'MOVA PARA CAPTURAR A LUZ · TOQUE PARA EXPLORAR',missingPdf:'O PDF deste certificado ainda não está disponível.'},en:{home:'Home',projects:'Projects',certificates:'Certificates',contact:'Contact',heroKicker:'GABRIEL FELIPE / CERTIFICATE ARCHIVE',heroTitle:'Learn.<br><em>Build.</em><br>Repeat.',heroText:'Every certificate marks an idea put into practice. Explore the archive and open any achievement as an interactive digital card.',totalLabel:'certificates',motionLabel:'interactive cards',periodLabel:'period',heroSideTitle:'A collection built to explore.',heroSideText:'Search by topic, institution, or skill. Move your cursor to reveal the holographic foil; touch a card to tilt it on mobile.',collectionTitle:'Achievement archive',collectionText:'44 records · courses, skills, and professional development',sortLabel:'ORDER · ARCHIVE',search:'Search certificates, skills, institutions...',all:'All',development:'Development',management:'Management',design:'Design',web3:'Web3',language:'Languages',fullstack:'Full-stack',showing:'Showing',of:'of',records:'certificates',noResults:'No certificate matches your search.',previous:'Previous',next:'Next',page:'Page',detailKicker:'CERTIFICATE DETAILS',issuer:'Issuer',date:'Date',duration:'Duration',download:'Download PDF',openCard:'View animated card',footerCopy:'Knowledge gathered through a journey of making and learning.',footerExplore:'Explore',footerSocial:'Social',footerContact:'Contact',footerRights:'All rights reserved.',skillConstellation:'SKILL CONSTELLATION',viewerHint:'MOVE TO CATCH THE LIGHT · TOUCH TO EXPLORE',missingPdf:'The PDF for this certificate is not available yet.'},es:{home:'Inicio',projects:'Proyectos',certificates:'Certificados',contact:'Contacto',heroKicker:'GABRIEL FELIPE / ARCHIVO DE CERTIFICADOS',heroTitle:'Aprender.<br><em>Crear.</em><br>Repetir.',heroText:'Cada certificado marca una idea puesta en práctica. Explora el archivo y abre cada logro como una tarjeta digital interactiva.',totalLabel:'certificados',motionLabel:'tarjetas interactivas',periodLabel:'periodo',heroSideTitle:'Una colección para explorar.',heroSideText:'Busca por tema, institución o habilidad. Mueve el cursor para revelar el efecto holográfico; toca la tarjeta para inclinarla en móvil.',collectionTitle:'Archivo de logros',collectionText:'44 registros · cursos, habilidades y desarrollo profesional',sortLabel:'ORDEN · ARCHIVO',search:'Buscar certificados, habilidades, instituciones...',all:'Todos',development:'Desarrollo',management:'Gestión',design:'Diseño',web3:'Web3',language:'Idiomas',fullstack:'Full-stack',showing:'Mostrando',of:'de',records:'certificados',noResults:'No hay certificados que coincidan.',previous:'Anterior',next:'Siguiente',page:'Página',detailKicker:'DETALLES DEL CERTIFICADO',issuer:'Institución',date:'Fecha',duration:'Duración',download:'Descargar PDF',openCard:'Ver tarjeta animada',footerCopy:'Conocimiento reunido a lo largo de un camino de creación y aprendizaje.',footerExplore:'Explorar',footerSocial:'Social',footerContact:'Contacto',footerRights:'Todos los derechos reservados.',skillConstellation:'CONSTELACIÓN DE HABILIDADES',viewerHint:'MUEVE PARA CAPTURAR LA LUZ · TOCA PARA EXPLORAR',missingPdf:'El PDF de este certificado aún no está disponible.'}};
+let lang='pt';try{lang=localStorage.getItem('portfolio-lang')||'pt'}catch(e){}if(!ui[lang])lang='pt';let activeFilter='all',query='',page=1,filtered=[...certificatesData],activeCertificate=null;
+const $=selector=>document.querySelector(selector);const $$=selector=>[...document.querySelectorAll(selector)];const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));const safeLink=value=>/^(https?:|\.\.?\/|\/)/i.test(String(value||''))?String(value):'#';
+ function getUI(){return ui[lang]||ui.pt}
+ function localizeCertificate(cert){
+     const locale=certificateLocale[lang]||certificateLocale.pt;
+     const translate=value=>{
+         if(lang==='en'||!value)return value;
+         return Object.keys(locale.terms).sort((a,b)=>b.length-a.length).reduce((text,term)=>text.replaceAll(term,locale.terms[term]),value);
+     };
+     const date=lang==='en'?cert.date:Object.entries(locale.months).reduce((text,item)=>text.replace(item[0],item[1]),cert.date);
+     const hours=(cert.duration.match(/\d+/)||[])[0]||cert.duration;
+     const typeLabel=lang==='en'?cert.type.charAt(0).toUpperCase()+cert.type.slice(1):(locale.categories[cert.type]||cert.type);
+     return{...cert,title:translate(cert.title),subtitle:translate(cert.subtitle),description:translate(cert.description),skills:cert.skills.map(translate),date,duration:lang==='en'?cert.duration:hours+' '+locale.hours,typeLabel};
+ }
+function categoryLabel(type){const dict=getUI();return dict[type]||type}function categoryFallback(type){return({development:'DEV',management:'OPS',design:'DES',web3:'WEB3',language:'LANG',fullstack:'FULL'})[type]||String(type).slice(0,4).toUpperCase()}
+function renderFilters(){const counts={all:certificatesData.length};certificatesData.forEach(cert=>counts[cert.type]=(counts[cert.type]||0)+1);const holder=$('#filters');holder.innerHTML='';Object.keys(counts).forEach(type=>{const button=document.createElement('button');button.type='button';button.className='filter-chip'+(type===activeFilter?' is-active':'');button.dataset.filter=type;button.innerHTML='<span>'+escapeHtml(type==='all'?getUI().all:categoryLabel(type))+'</span><b>'+counts[type]+'</b>';holder.appendChild(button)})}
+function applyFilters(){const needle=query.trim().toLocaleLowerCase();filtered=certificatesData.filter(cert=>(activeFilter==='all'||cert.type===activeFilter)&&(!needle||[cert.title,cert.subtitle,cert.issuer,cert.date,cert.duration,cert.description,...cert.skills].join(' ').toLocaleLowerCase().includes(needle)||[localizeCertificate(cert).title,localizeCertificate(cert).subtitle,localizeCertificate(cert).description,...localizeCertificate(cert).skills].join(' ').toLocaleLowerCase().includes(needle)));page=1;renderCards()}
+function categoryPath(type){return CERTIFICATE_CATEGORY_ASSETS[type]||CERTIFICATE_CATEGORY_ASSETS.development}
+function makeCard(cert,index){const item=localizeCertificate(cert);const card=document.createElement('article');card.className='cert-card';card.dataset.id=cert.id;card.tabIndex=0;card.style.setProperty('--delay',(index%12)*42+'ms');const skills=item.skills.slice(0,3).map(skill=>'<span>'+escapeHtml(skill)+'</span>').join('');card.innerHTML='<div class="cert-art"><img loading="lazy" src="'+escapeHtml(safeLink(cert.image))+'" alt="'+escapeHtml(item.title)+'" data-art><span class="archive-code">ARCHIVE / '+String(cert.id).padStart(3,'0')+'</span><span class="category-sigil" data-fallback="'+escapeHtml(categoryFallback(cert.type))+'" aria-label="'+escapeHtml(item.typeLabel)+'"><img loading="lazy" src="'+escapeHtml(categoryPath(cert.type))+'" alt=""></span><span class="art-title">'+escapeHtml(item.issuer)+' · '+escapeHtml(item.typeLabel)+'</span></div><div class="cert-info"><h3 class="cert-title">'+escapeHtml(item.title)+'</h3><p class="cert-subtitle">'+escapeHtml(item.subtitle)+'</p><div class="cert-issuer"><i class="issuer-mark"></i>'+escapeHtml(item.issuer)+'</div><p class="cert-description">'+escapeHtml(item.description)+'</p><div class="cert-skills">'+skills+'</div><div class="cert-meta"><span>◷ '+escapeHtml(item.date)+'</span><span>◷ '+escapeHtml(item.duration)+'</span></div><div class="cert-actions"><button class="card-action primary" data-action="details" data-id="'+cert.id+'">◉ '+escapeHtml(getUI().openCard==='View animated card'?'View':'Ver')+'</button><button class="card-action" data-action="viewer" data-id="'+cert.id+'">✧ '+escapeHtml(getUI().openCard)+'</button></div></div>';const icon=card.querySelector('.category-sigil img');icon.addEventListener('load',()=>icon.parentElement.classList.add('has-icon'));icon.addEventListener('error',()=>icon.remove());const art=card.querySelector('[data-art]');art.addEventListener('error',()=>{art.style.display='none';card.querySelector('.cert-art').classList.add('art-missing')});return card}
+function renderCards(){const grid=$('#certificates-grid'),dict=getUI(),start=(page-1)*CONFIG.perPage,rows=filtered.slice(start,start+CONFIG.perPage);grid.innerHTML='';if(!rows.length){grid.innerHTML='<div class="empty-state">'+escapeHtml(dict.noResults)+'</div>'}else rows.forEach((cert,index)=>grid.appendChild(makeCard(cert,index)));$('#results-count').textContent=dict.showing+' '+(rows.length?start+1:0)+'—'+(start+rows.length)+' '+dict.of+' '+filtered.length+' '+dict.records;renderPagination();attachCardMotion()}
+function renderPagination(){const holder=$('#pagination'),pages=Math.ceil(filtered.length/CONFIG.perPage);holder.innerHTML='';if(pages<2)return;const add=(text,to,disabled,active)=>{const button=document.createElement('button');button.type='button';button.className='page-button'+(active?' is-active':'');button.textContent=text;button.disabled=disabled;button.addEventListener('click',()=>{page=to;renderCards();$('#collection').scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})});holder.appendChild(button)};add('← '+getUI().previous,page-1,page===1,false);for(let n=1;n<=pages;n++)add(String(n),n,false,n===page);add(getUI().next+' →',page+1,page===pages,false);const count=document.createElement('span');count.className='page-count';count.textContent=getUI().page+' '+page+' / '+pages;holder.appendChild(count)}
+function showNotice(text){const node=document.createElement('div');node.className='notification';node.textContent=text;document.body.appendChild(node);setTimeout(()=>node.remove(),2800)}
+function findCertificate(id){return certificatesData.find(cert=>cert.id===Number(id))}function setDetailField(id,text){$('#'+id).textContent=text||'—'}function openDetails(id){const cert=findCertificate(id);if(!cert)return;activeCertificate=cert;const item=localizeCertificate(cert);$('#detail-title').textContent=item.title;$('#detail-subtitle').textContent=item.subtitle;$('#detail-issuer').textContent=item.issuer;$('#detail-date').textContent=item.date;$('#detail-duration').textContent=item.duration;$('#detail-id').textContent='#'+String(cert.id).padStart(4,'0');$('#detail-description').textContent=item.description;const image=$('#detail-image');image.src=safeLink(cert.image);image.alt=item.title;$('#detail-skills').innerHTML=item.skills.map(skill=>'<span>'+escapeHtml(skill)+'</span>').join('');const pdf=$('#detail-pdf');pdf.href=safeLink(cert.pdfUrl);pdf.hidden=pdf.href.endsWith('#');pdf.download=(cert.title||'certificate').replace(/[^a-z0-9_-]+/gi,'_')+'.pdf';$('#details-modal').classList.add('is-open');$('#details-modal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}function closeDetails(){const modal=$('#details-modal');modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');if(!$('#viewer').classList.contains('is-open'))document.body.style.overflow=''}
+function openViewer(cert){activeCertificate=cert;const item=localizeCertificate(cert);$('#viewer-title').textContent=item.title;$('#viewer-subtitle').textContent=item.subtitle;$('#viewer-issuer').textContent=item.issuer;$('#viewer-date').textContent=item.date;$('#viewer-duration').textContent=item.duration;$('#viewer-index').textContent=String(cert.id).padStart(3,'0');$('#viewer-id').textContent='ID / '+String(cert.id).padStart(4,'0');$('#viewer-description').textContent=item.description;$('#viewer-image').src=safeLink(cert.image);$('#viewer-image').alt=item.title;$('#viewer-sigil').textContent=categoryFallback(cert.type);$('#viewer-sigil').innerHTML='<img src="'+escapeHtml(categoryPath(cert.type))+'" alt="'+escapeHtml(item.typeLabel)+'">';$('#viewer-sigil img').addEventListener('error',()=>{$('#viewer-sigil').textContent=categoryFallback(cert.type)});$('#viewer-skills').innerHTML=item.skills.slice(0,5).map(skill=>'<span>'+escapeHtml(skill)+'</span>').join('');$('#viewer').classList.add('is-open');$('#viewer').setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}function closeViewer(){const viewer=$('#viewer');viewer.classList.remove('is-open');viewer.setAttribute('aria-hidden','true');document.body.style.overflow=$('#details-modal').classList.contains('is-open')?'hidden':'';$('#viewer-card').style.setProperty('--rx','0deg');$('#viewer-card').style.setProperty('--ry','0deg')}
+$('#search-input').addEventListener('input',event=>{query=event.target.value;applyFilters()});$('#filters').addEventListener('click',event=>{const button=event.target.closest('[data-filter]');if(!button)return;activeFilter=button.dataset.filter;renderFilters();applyFilters()});$('#certificates-grid').addEventListener('click',event=>{const button=event.target.closest('[data-action]');if(!button)return;const cert=findCertificate(button.dataset.id);if(!cert)return;if(button.dataset.action==='details')openDetails(cert.id);else if(button.dataset.action==='viewer')openViewer(cert)});$('#certificates-grid').addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.classList.contains('cert-card')){event.preventDefault();openDetails(event.target.dataset.id)}});$$('[data-close-details]').forEach(button=>button.addEventListener('click',closeDetails));$('#details-modal').addEventListener('click',event=>{if(event.target.id==='details-modal')closeDetails()});$('#detail-viewer').addEventListener('click',()=>{if(activeCertificate)openViewer(activeCertificate)});$('#viewer-close').addEventListener('click',closeViewer);$('#viewer').addEventListener('click',event=>{if(event.target.id==='viewer')closeViewer()});document.addEventListener('keydown',event=>{if(event.key==='Escape'){if($('#viewer').classList.contains('is-open'))closeViewer();else if($('#details-modal').classList.contains('is-open'))closeDetails()}});$('#language').value=lang;$('#language').addEventListener('change',event=>{lang=event.target.value;applyLanguage()});$('#year').textContent=new Date().getFullYear();const menu=$('#site-nav'),toggle=$('#menu-toggle');toggle.addEventListener('click',()=>{const open=menu.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('is-open');toggle.setAttribute('aria-expanded','false')}));
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;function attachCardMotion(){const canTilt=window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduced;$$('.cert-card').forEach(card=>{if(card.dataset.motionReady)return;card.dataset.motionReady='1';if(!canTilt)return;card.addEventListener('pointermove',event=>{const rect=card.getBoundingClientRect(),x=(event.clientX-rect.left)/rect.width,y=(event.clientY-rect.top)/rect.height;card.style.setProperty('--rx',((.5-y)*7)+'deg');card.style.setProperty('--ry',((x-.5)*9)+'deg');card.style.setProperty('--mx',(x*100)+'%');card.style.setProperty('--my',(y*100)+'%')});card.addEventListener('pointerleave',()=>{card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg')});card.addEventListener('touchstart',event=>{const touch=event.touches[0],rect=card.getBoundingClientRect(),x=(touch.clientX-rect.left)/rect.width,y=(touch.clientY-rect.top)/rect.height;card.style.setProperty('--mx',(x*100)+'%');card.style.setProperty('--my',(y*100)+'%');card.style.setProperty('--rx',((.5-y)*4)+'deg');card.style.setProperty('--ry',((x-.5)*5)+'deg')},{passive:true});card.addEventListener('touchend',()=>{card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg')},{passive:true})})}
+const viewerCard=$('#viewer-card');function tiltViewer(event){const rect=viewerCard.getBoundingClientRect(),point=event.touches?event.touches[0]:event,x=(point.clientX-rect.left)/rect.width,y=(point.clientY-rect.top)/rect.height;viewerCard.style.setProperty('--rx',((.5-y)*11)+'deg');viewerCard.style.setProperty('--ry',((x-.5)*14)+'deg');viewerCard.style.setProperty('--mx',(x*100)+'%');viewerCard.style.setProperty('--my',(y*100)+'%')}viewerCard.addEventListener('pointermove',event=>{if(!reduced)tiltViewer(event)});viewerCard.addEventListener('touchstart',event=>{if(!reduced)tiltViewer(event)},{passive:true});viewerCard.addEventListener('pointerleave',()=>{viewerCard.style.setProperty('--rx','0deg');viewerCard.style.setProperty('--ry','0deg')});
+function applyLanguage(){const dict=getUI();document.documentElement.lang=lang==='pt'?'pt-BR':lang;$$('[data-l10n]').forEach(el=>{const key=el.dataset.l10n;if(dict[key])el.innerHTML=dict[key]});$('#search-input').placeholder=dict.search;try{localStorage.setItem('portfolio-lang',lang)}catch(e){}renderFilters();applyFilters()}applyLanguage();
+</script></body></html>

@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
         particlesJS('particles-js', {
             particles: {
                 number: { value: 60, density: { enable: true, value_area: 800 } },
-                color: { value: '#7c4dff' },
+            color: { value: ['#74e4d1', '#d4f271', '#78baff'] },
                 shape: { type: 'circle' },
                 opacity: { 
                     value: 0.4, 
@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 line_linked: {
                     enable: true,
                     distance: 140,
-                    color: '#7c4dff',
+                    color: '#74e4d1',
                     opacity: 0.3,
                     width: 1
                 },
@@ -83,6 +83,26 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     };
     window.addEventListener('scroll', handleHeaderScroll, { passive: true });
+
+    // Keep the active page section reflected in the navigation rail.
+    const sectionLinks = [...document.querySelectorAll('#main-header .nav-link[href^="#"]')];
+    const sectionTargets = sectionLinks
+        .map(link => ({ link, section: document.querySelector(link.getAttribute('href')) }))
+        .filter(item => item.section);
+    if ('IntersectionObserver' in window && sectionTargets.length) {
+        const sectionObserver = new IntersectionObserver((entries) => {
+            const visible = entries.filter(entry => entry.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+            if (!visible) return;
+            sectionTargets.forEach(({ link, section }) => {
+                const isCurrent = section === visible.target;
+                link.classList.toggle('active', isCurrent);
+                if (isCurrent) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
+            });
+        }, { rootMargin: '-22% 0px -58% 0px', threshold: [0, .15, .4, .7] });
+        sectionTargets.forEach(({ section }) => sectionObserver.observe(section));
+    }
     
     // ===== PARALLAX EFFECT =====
     const parallaxElements = document.querySelectorAll('#particles-js');
@@ -451,7 +471,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 left: ${x}px;
                 top: ${y}px;
                 border-radius: 50%;
-                background: rgba(124, 77, 255, 0.3);
+                background: rgba(116, 228, 209, 0.28);
                 transform: scale(0);
                 animation: ripple 0.5s ease-out;
                 pointer-events: none;

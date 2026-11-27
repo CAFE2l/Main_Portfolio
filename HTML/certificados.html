@@ -7,8 +7,8 @@
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../CSS/certificados.css">
     <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/certificados.css">
     <link rel="shortcut icon" href="../IMG/favicon.png" type="image/x-icon">    
 </head>
 <body>
@@ -199,11 +199,30 @@
                     <button class="action-btn view-btn" id="modal-download-pdf">
                         <i class="fas fa-download"></i> <span data-i18n="cert_download">Baixar PDF</span>
                     </button>
-                    <button class="action-btn download-btn" id="modal-share">
-                        <i class="fas fa-share-alt"></i> <span data-i18n="cert_share">Compartilhar</span>
+                    <button class="action-btn download-btn" id="modal-card-view">
+                        <i class="fas fa-sparkles"></i> <span>Ver Card Animado</span>
                     </button>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <div class="collectible-overlay" id="collectible-overlay" aria-hidden="true">
+        <button class="collectible-close" id="collectible-close" aria-label="Fechar card"><i class="fas fa-times"></i></button>
+        <div class="collectible-stage">
+            <p class="collectible-kicker">GABRIEL FELIPE <span>／</span> CERTIFICATE ARCHIVE</p>
+            <article class="collectible-card" id="collectible-card" aria-label="Card colecionável do certificado">
+                <div class="collectible-card-art"><img id="collectible-image" src="" alt=""><span class="collectible-art-index">ARCHIVE <b id="collectible-index">001</b></span></div>
+                <div class="collectible-card-content">
+                    <div class="collectible-card-top"><span id="collectible-issuer">ISSUER</span><span class="collectible-edition">✦ SPECIAL EDITION</span></div>
+                    <h2 id="collectible-title">Certificate</h2>
+                    <p class="collectible-subtitle" id="collectible-subtitle"></p>
+                    <div class="collectible-skills-label">SKILL CONSTELLATION</div>
+                    <div class="collectible-skills" id="collectible-skills"></div>
+                    <div class="collectible-card-foot"><span id="collectible-date"></span><span id="collectible-duration"></span><b id="collectible-id"></b></div>
+                </div>
+            </article>
+            <p class="collectible-hint">MOVE TO CATCH THE LIGHT <span>✳</span></p>
         </div>
     </div>
 
@@ -1339,8 +1358,8 @@
                             <button class="action-btn view-btn" data-id="${certificate.id}">
                                 <i class="fas fa-eye"></i> ${t.cert_view || 'View'}
                             </button>
-                            <button class="action-btn download-btn" data-id="${certificate.id}">
-                                <i class="fas fa-download"></i> ${t.cert_pdf || 'PDF'}
+                            <button class="action-btn collectible-trigger" data-id="${certificate.id}">
+                                <i class="fas fa-sparkles"></i> Ver Card Animado
                             </button>
                         </div>
                     </div>
@@ -1463,9 +1482,8 @@
                 });
                 
                 document.getElementById('modal-download-pdf').innerHTML = `<i class="fas fa-download"></i> ${t.cert_download || 'Download PDF'}`;
-                document.getElementById('modal-share').innerHTML = `<i class="fas fa-share-alt"></i> ${t.cert_share || 'Share'}`;
                 document.getElementById('modal-download-pdf').onclick = () => this.downloadCertificate(certificate);
-                document.getElementById('modal-share').onclick = () => this.shareCertificate(certificate);
+                document.getElementById('modal-card-view').onclick = () => CollectibleViewer.open(certificate);
                 
                 document.getElementById('certificate-modal').style.display = 'flex';
                 document.body.style.overflow = 'hidden';
@@ -1526,6 +1544,47 @@
             }
         };
 
+        // ====== ANIMATED COLLECTIBLE VIEW ======
+        const CollectibleViewer = {
+            open(certificate) {
+                const localized = localizeCertificate(certificate);
+                const overlay = document.getElementById('collectible-overlay');
+                document.getElementById('collectible-title').textContent = localized.title;
+                document.getElementById('collectible-subtitle').textContent = localized.subtitle;
+                document.getElementById('collectible-issuer').textContent = localized.issuer;
+                document.getElementById('collectible-date').textContent = localized.date;
+                document.getElementById('collectible-duration').textContent = localized.duration;
+                document.getElementById('collectible-index').textContent = String(certificate.id).padStart(3, '0');
+                document.getElementById('collectible-id').textContent = `ID / ${String(certificate.id).padStart(4, '0')}`;
+                const image = document.getElementById('collectible-image');
+                image.src = certificate.image;
+                image.alt = localized.title;
+                const skills = document.getElementById('collectible-skills');
+                skills.innerHTML = localized.skills.slice(0, 5).map(skill => `<span>${Utils.sanitizeHTML(skill)}</span>`).join('');
+                overlay.classList.add('is-open');
+                overlay.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            },
+            close() {
+                const overlay = document.getElementById('collectible-overlay');
+                overlay.classList.remove('is-open');
+                overlay.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = document.getElementById('certificate-modal').style.display === 'flex' ? 'hidden' : '';
+                document.getElementById('collectible-card').style.setProperty('--rx', '0deg');
+                document.getElementById('collectible-card').style.setProperty('--ry', '0deg');
+            },
+            tilt(event) {
+                const card = document.getElementById('collectible-card');
+                const rect = card.getBoundingClientRect();
+                const x = (event.clientX - rect.left) / rect.width;
+                const y = (event.clientY - rect.top) / rect.height;
+                card.style.setProperty('--rx', `${((0.5 - y) * 10).toFixed(2)}deg`);
+                card.style.setProperty('--ry', `${((x - 0.5) * 12).toFixed(2)}deg`);
+                card.style.setProperty('--light-x', `${(x * 100).toFixed(1)}%`);
+                card.style.setProperty('--light-y', `${(y * 100).toFixed(1)}%`);
+            }
+        };
+
         // ====== EVENT LISTENERS ======
         function setupEventListeners() {
             const menuBtn = document.querySelector('#main-header button[class*="md:hidden"]');
@@ -1570,9 +1629,13 @@
             document.getElementById('certificates-container').addEventListener('click', (e) => {
                 const viewBtn = e.target.closest('.view-btn');
                 const downloadBtn = e.target.closest('.download-btn');
+                const collectibleBtn = e.target.closest('.collectible-trigger');
                 
                 if (viewBtn) {
                     ModalManager.open(parseInt(viewBtn.dataset.id));
+                } else if (collectibleBtn) {
+                    const cert = certificatesData.find(c => c.id === parseInt(collectibleBtn.dataset.id));
+                    if (cert) CollectibleViewer.open(cert);
                 } else if (downloadBtn) {
                     const cert = certificatesData.find(c => c.id === parseInt(downloadBtn.dataset.id));
                     if (cert) ModalManager.downloadCertificate(cert);
@@ -1581,6 +1644,18 @@
 
             // Modal
             document.getElementById('modal-close').addEventListener('click', () => ModalManager.close());
+            document.getElementById('collectible-close').addEventListener('click', () => CollectibleViewer.close());
+            document.getElementById('collectible-overlay').addEventListener('click', (e) => {
+                if (e.target.id === 'collectible-overlay') CollectibleViewer.close();
+            });
+            const collectibleCard = document.getElementById('collectible-card');
+            collectibleCard.addEventListener('pointermove', (e) => {
+                if (e.pointerType === 'mouse' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) CollectibleViewer.tilt(e);
+            });
+            collectibleCard.addEventListener('pointerleave', () => {
+                collectibleCard.style.setProperty('--rx', '0deg');
+                collectibleCard.style.setProperty('--ry', '0deg');
+            });
             document.getElementById('certificate-modal').addEventListener('click', (e) => {
                 if (e.target.id === 'certificate-modal') ModalManager.close();
             });
@@ -1602,8 +1677,9 @@
             // Teclado
             document.addEventListener('keydown', (e) => {
                 const modal = document.getElementById('certificate-modal');
-                if (modal.style.display === 'flex' && e.key === 'Escape') {
-                    ModalManager.close();
+                if (e.key === 'Escape') {
+                    if (document.getElementById('collectible-overlay').classList.contains('is-open')) CollectibleViewer.close();
+                    else if (modal.style.display === 'flex') ModalManager.close();
                 }
             });
         }

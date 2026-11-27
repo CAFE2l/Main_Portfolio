@@ -1767,3 +1767,66 @@
                 min-width: 100%;
             }
         }
+
+        /* Certificate archive: editorial ink, paper and signal-orange identity */
+        body { background: #10110f !important; color: #f2eee4; }
+        body::before { background: repeating-linear-gradient(90deg, rgba(238,232,216,.035) 0 1px, transparent 1px 72px); mask-image: linear-gradient(#000, transparent 88%); }
+        #main-header { background: rgba(16,17,15,.96) !important; border: 0 !important; border-bottom: 1px solid rgba(238,232,216,.16) !important; box-shadow: none !important; backdrop-filter: none !important; }
+        .hero-section { min-height: 72vh; background: #10110f !important; }
+        .hero-content { text-align: left; max-width: 1120px; margin: auto; padding: 90px 30px 50px; }
+        .hero-title { max-width: 900px; font-size: clamp(3rem, 8vw, 7.5rem); letter-spacing: -.075em; line-height: .9; }
+        .hero-title::before { content: 'FIELD NOTES / 2026'; display: block; color: #ef6b45; font: 600 12px/1.4 monospace; letter-spacing: .16em; margin-bottom: 32px; }
+        .hero-title span { color: #ef6b45 !important; background: none !important; -webkit-text-fill-color: #ef6b45; animation: none !important; filter: none !important; }
+        .hero-subtitle { margin: 28px 0 0; max-width: 490px; color: #aaa99f; font-size: 1rem; }
+        #certificates { background: #10110f; }
+        .section-header { text-align: left; margin-bottom: 28px; }
+        .section-title { font-size: clamp(2rem, 4vw, 3.7rem); letter-spacing: -.06em; text-shadow: none; }
+        .section-subtitle, .page-info { color: #aaa99f; }
+        .search-input, .filter-btn { border-radius: 4px; background: #191a17 !important; border-color: #34352f !important; backdrop-filter: none !important; }
+        .filter-btn.active { color: #10110f !important; background: #ef6b45 !important; border-color: #ef6b45 !important; box-shadow: none !important; }
+        .certificates-grid { gap: 20px; perspective: none; }
+        .certificate-card { border-radius: 4px; border: 1px solid #363731; background: #191a17 !important; backdrop-filter: none !important; box-shadow: none !important; transform: none !important; }
+        .certificate-card::before, .certificate-card::after { display: none; }
+        .certificate-card:hover { border-color: #ef6b45; transform: translateY(-4px) !important; box-shadow: 0 18px 40px #0007 !important; }
+        .certificate-image { height: 190px; background: #24251f; }
+        .certificate-overlay { background: linear-gradient(0deg, #191a17 0%, transparent 58%) !important; }
+        .certificate-badge { border-radius: 2px; color: #ef6b45 !important; background: #10110f !important; border: 1px solid #545047; box-shadow: none !important; backdrop-filter: none; }
+        .certificate-content { padding: 22px; }
+        .certificate-title { font-size: 1.35rem; letter-spacing: -.04em; }
+        .certificate-issuer, .detail-group h4, .skill-tag { color: #ef6b45 !important; }
+        .certificate-description { color: #aaa99f; }
+        .certificate-meta { border-top-color: #34352f; }
+        .action-btn { border-radius: 3px; box-shadow: none !important; }
+        .view-btn { color: #10110f !important; background: #ef6b45 !important; }
+        .collectible-trigger { background: transparent !important; border: 1px solid #57564e !important; color: #f2eee4 !important; }
+        .collectible-trigger:hover { border-color: #ef6b45 !important; color: #ef6b45 !important; }
+        .modal-content { border-radius: 5px; background: #191a17 !important; border: 1px solid #4a4941; box-shadow: 0 30px 90px #000b; backdrop-filter: none !important; }
+        .modal-image { background: #10110f; border-color: #34352f; box-shadow: none; }
+        .pagination-btn.active { background: #ef6b45 !important; color: #10110f !important; box-shadow: none; }
+        .collectible-overlay { position: fixed; inset: 0; z-index: 11000; display: grid; place-items: center; padding: 28px; background: radial-gradient(ellipse at 50% 45%, #323329 0, #171813 44%, #0c0d0b 100%); opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility .45s; overflow: auto; }
+        .collectible-overlay.is-open { opacity: 1; visibility: visible; }
+        .collectible-close { position: absolute; right: 28px; top: 24px; width: 46px; height: 46px; border: 1px solid #77756b; border-radius: 50%; background: transparent; color: #f2eee4; cursor: pointer; font-size: 18px; }
+        .collectible-stage { display: grid; justify-items: center; gap: 18px; width: min(100%, 540px); perspective: 1200px; }
+        .collectible-kicker, .collectible-hint { color: #aaa99f; font: 600 10px/1.4 monospace; letter-spacing: .18em; text-align: center; }
+        .collectible-kicker span, .collectible-hint span { color: #ef6b45; }
+        .collectible-card { --rx: 0deg; --ry: 0deg; --light-x: 50%; --light-y: 30%; position: relative; width: min(100%, 430px); padding: 9px; border-radius: 19px; background: linear-gradient(135deg,#fff1be,#7f785f 12%,#f1d596 24%,#524d44 39%,#fff0bd 53%,#887e66 71%,#f1d596 88%,#514d44); box-shadow: 0 38px 100px #000b, 0 0 50px #f3c77b22; transform: rotateX(var(--rx)) rotateY(var(--ry)) scale(.9); opacity: .3; transition: transform .16s ease-out, opacity .6s ease, box-shadow .3s; transform-style: preserve-3d; overflow: hidden; }
+        .collectible-overlay.is-open .collectible-card { transform: rotateX(var(--rx)) rotateY(var(--ry)) scale(1); opacity: 1; transition: transform .18s ease-out, opacity .55s cubic-bezier(.2,.8,.2,1), box-shadow .3s; }
+        .collectible-card::before { content: ''; position: absolute; z-index: 3; inset: 9px; border-radius: 12px; pointer-events: none; background: linear-gradient(115deg,transparent 15%,rgba(255,255,255,.5) 28%,transparent 39%), radial-gradient(ellipse at var(--light-x) var(--light-y),#fff9 0, #fff2 10%,transparent 43%), repeating-linear-gradient(132deg,transparent 0 14px,#fff1 15px,transparent 17px 29px); mix-blend-mode: screen; background-size: 240% 240%, auto, auto; animation: foilSweep 7s linear infinite; }
+        .collectible-card::after { content: ''; position: absolute; z-index: 2; inset: 9px; border-radius: 12px; pointer-events: none; background: linear-gradient(125deg,#f44a2b22,#ffda5528 22%,#50d8cb27 45%,#8392ff28 65%,#ff5a9b29); mix-blend-mode: color-dodge; }
+        .collectible-card-art { height: 202px; position: relative; overflow: hidden; border-radius: 11px 11px 0 0; background: #20221d; }
+        .collectible-card-art img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.82) contrast(1.06); }
+        .collectible-art-index { position: absolute; right: 12px; bottom: 12px; padding: 6px 9px; background: #11120fdd; color: #f2eee4; font: 10px monospace; letter-spacing: .14em; }
+        .collectible-art-index b { color: #ef6b45; }
+        .collectible-card-content { position: relative; z-index: 1; padding: 18px 19px 15px; color: #f4efdf; background: linear-gradient(145deg,#25251f,#151612 70%); border-radius: 0 0 11px 11px; }
+        .collectible-card-top, .collectible-card-foot { display: flex; justify-content: space-between; gap: 10px; align-items: center; color: #d6c9a5; font: 600 9px monospace; letter-spacing: .1em; }
+        .collectible-edition { color: #efb879; }
+        .collectible-card-content h2 { margin: 12px 0 1px; color: #fff8e7; font-size: clamp(1.65rem, 7vw, 2.3rem); letter-spacing: -.055em; line-height: 1; }
+        .collectible-subtitle { color: #b9b4a6; font-size: 12px; }
+        .collectible-skills-label { margin-top: 16px; padding-top: 12px; border-top: 1px solid #ffffff22; color: #efb879; font: 600 9px monospace; letter-spacing: .16em; }
+        .collectible-skills { display: flex; flex-wrap: wrap; gap: 6px; margin: 9px 0 16px; }
+        .collectible-skills span { padding: 5px 8px; border: 1px solid #d3bc814f; border-radius: 2px; color: #e9e1cc; font-size: 10px; background: #ffffff08; }
+        .collectible-card-foot { padding-top: 11px; border-top: 1px solid #ffffff22; color: #aca797; font-size: 8px; }
+        .collectible-card-foot b { color: #efb879; }
+        @keyframes foilSweep { 0% { background-position: 150% -40%,0 0,0 0; } 100% { background-position: -100% 120%,0 0,0 0; } }
+        @media (max-width: 600px) { .hero-content { padding-inline: 20px; } .hero-section { min-height: 58vh; } .collectible-overlay { padding: 70px 14px 22px; } .collectible-card { width: min(100%, 390px); } .collectible-card-art { height: 175px; } .collectible-close { top: 14px; right: 14px; } }
+        @media (prefers-reduced-motion: reduce) { .collectible-card, .collectible-card::before, .certificate-card, .collectible-overlay { animation: none !important; transition-duration: .01ms !important; } }

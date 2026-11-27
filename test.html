@@ -893,6 +893,173 @@
             box-shadow: 0 0 18px rgba(124, 77, 255, 0.32);
             transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
         }
+        /* Ember theme: shared color language with the main portfolio */
+        :root {
+            color-scheme: dark;
+            --void: #080706;
+            --panel: #15100d;
+            --ember: #ff5722;
+            --orange: #ff8a1f;
+            --gold: #ffd44d;
+            --paper: #fff8ed;
+            --muted: #ad9f93;
+            --ember-line: rgba(255, 151, 57, .18);
+        }
+        html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+        body {
+            color: var(--paper);
+            background:
+                radial-gradient(ellipse at 76% 16%, rgba(255, 93, 24, .14), transparent 34%),
+                radial-gradient(ellipse at 8% 60%, rgba(255, 196, 54, .06), transparent 32%),
+                var(--void);
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        body::before {
+            content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+            background: linear-gradient(180deg, rgba(255,255,255,.018), transparent 38%);
+        }
+        .container { max-width: 1320px; }
+        .nav-header {
+            background: rgba(8, 7, 6, .78);
+            border-bottom: 1px solid rgba(255, 160, 55, .17);
+            box-shadow: 0 12px 36px rgba(0,0,0,.3);
+            backdrop-filter: blur(20px) saturate(145%);
+        }
+        .logo { color: var(--paper); }
+        .logo .logo-mark, .logo .logo-slash { color: var(--orange); text-shadow: 0 0 14px rgba(255, 108, 25, .6); }
+        .logo .logo-image { filter: drop-shadow(0 0 12px rgba(255, 111, 26, .55)); }
+        .nav-link { color: #c7bdb3; }
+        .nav-link:hover { color: var(--gold); text-shadow: 0 0 16px rgba(255, 153, 43, .38); }
+        .nav-link::after {
+            background: linear-gradient(90deg, var(--ember), var(--orange), var(--gold));
+            box-shadow: 0 0 18px rgba(255, 138, 31, .3);
+        }
+        .hero-section {
+            min-height: 88vh;
+            background:
+                radial-gradient(ellipse at 78% 48%, rgba(255, 100, 24, .2), transparent 31%),
+                radial-gradient(ellipse at 18% 35%, rgba(255, 195, 49, .08), transparent 28%),
+                linear-gradient(145deg, #0a0807, #100b08 62%, #090807);
+        }
+        .hero-section::after {
+            content: ""; position: absolute; width: min(42vw, 500px); aspect-ratio: 1;
+            right: 7%; top: 22%; border: 1px solid rgba(255, 185, 57, .18);
+            border-radius: 50%; transform: rotateX(68deg) rotateZ(-16deg);
+            box-shadow: 0 0 60px rgba(255, 91, 25, .1), inset 0 0 42px rgba(255, 121, 27, .06);
+            animation: orbit-spin 36s linear infinite; pointer-events: none;
+        }
+        .hero-content { position: relative; z-index: 1; }
+        .hero-title {
+            font-size: clamp(3.3rem, 7vw, 6rem);
+            line-height: .98;
+            letter-spacing: -.065em;
+            text-shadow: 0 10px 44px rgba(0,0,0,.38);
+        }
+        .hero-title span {
+            background: linear-gradient(110deg, #fff4e2 4%, #ffb12b 45%, #ff5a22 88%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .hero-subtitle { color: #b8aaa0; }
+        .search-input {
+            background: rgba(20, 15, 11, .76);
+            border: 1px solid rgba(255, 169, 54, .2);
+            border-radius: 18px;
+            box-shadow: 0 18px 42px rgba(0,0,0,.22), inset 0 1px rgba(255,255,255,.04);
+        }
+        .search-input:focus { border-color: rgba(255, 171, 40, .72); box-shadow: 0 0 0 4px rgba(255, 105, 27, .1); }
+        .search-icon { color: var(--orange); }
+        .section-title { color: var(--paper); letter-spacing: -.04em; }
+        .section-subtitle, .certificate-description { color: #b2a69d; }
+        .filter-btn {
+            color: #c1b5ab; background: rgba(255,255,255,.035);
+            border: 1px solid rgba(255, 163, 49, .16); border-radius: 999px;
+        }
+        .filter-btn:hover { color: var(--paper); border-color: rgba(255, 187, 57, .42); background: rgba(255, 101, 27, .1); }
+        .filter-btn.active {
+            color: #1b0c05; border-color: rgba(255, 216, 98, .55);
+            background: linear-gradient(105deg, var(--ember), var(--orange) 58%, var(--gold));
+            box-shadow: 0 8px 26px rgba(255, 90, 28, .25);
+        }
+        .filter-count { color: inherit; }
+        .certificate-card {
+            position: relative;
+            background: linear-gradient(145deg, rgba(31,22,16,.96), rgba(13,10,8,.98));
+            border: 1px solid rgba(255, 161, 48, .16);
+            border-radius: 22px;
+            box-shadow: 0 18px 42px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.04);
+            transform-style: preserve-3d;
+            transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s ease, box-shadow .35s ease;
+        }
+        .certificate-card:hover {
+            transform: translateY(-9px) rotateX(1.5deg) rotateY(-1.2deg);
+            border-color: rgba(255, 183, 57, .48);
+            box-shadow: 0 28px 64px rgba(0,0,0,.42), 0 0 32px rgba(255, 97, 25, .09);
+        }
+        .certificate-image { background: #130e0a; }
+        .certificate-image img { transition: transform .7s cubic-bezier(.2,.8,.2,1), filter .4s ease; }
+        .certificate-card:hover .certificate-image img { transform: scale(1.07); filter: saturate(1.12); }
+        .certificate-overlay { background: linear-gradient(to bottom, transparent 0%, rgba(14,9,6,.94) 100%); }
+        .certificate-badge {
+            color: var(--gold); border: 1px solid rgba(255, 185, 54, .22);
+            background: rgba(14,10,8,.88); backdrop-filter: blur(10px);
+        }
+        .certificate-issuer, .detail-group h4 { color: var(--orange); }
+        .certificate-meta { border-top-color: rgba(255,255,255,.08); }
+        .certificate-date, .certificate-duration, .detail-label { color: #988b80; }
+        .action-btn { border-radius: 999px; }
+        .view-btn {
+            color: #1b0c05;
+            background: linear-gradient(105deg, var(--ember), var(--orange) 60%, var(--gold));
+            box-shadow: 0 8px 24px rgba(255, 91, 27, .18);
+        }
+        .view-btn:hover { background: linear-gradient(105deg, #ff6b2b, #ff9b27 60%, #ffe16b); }
+        .download-btn { color: var(--paper); background: rgba(255,255,255,.045); border: 1px solid rgba(255, 167, 53, .2); }
+        .download-btn:hover { background: rgba(255, 116, 28, .12); }
+        .notification { background: linear-gradient(145deg, #1b1410, #100c09); border-color: rgba(255, 148, 41, .34); }
+        .pagination-btn { background: rgba(255,255,255,.035); border-color: rgba(255, 163, 49, .16); }
+        .pagination-btn:hover:not(.disabled) { background: rgba(255, 101, 27, .11); border-color: rgba(255, 183, 57, .42); }
+        .pagination-btn.active { color: #1b0c05; border-color: rgba(255, 216, 98, .55); background: linear-gradient(105deg, var(--ember), var(--orange), var(--gold)); }
+        #contact { background: linear-gradient(140deg, rgba(24,16,11,.92), rgba(8,7,6,.98)); border-top: 1px solid rgba(255, 160, 55, .13); }
+        .social-link { color: #c4b8ae; background: rgba(255,255,255,.035); border-color: rgba(255, 163, 49, .16); border-radius: 17px; }
+        .social-link:hover { color: #1b0c05; background: linear-gradient(105deg, var(--ember), var(--orange), var(--gold)); border-color: var(--orange); box-shadow: 0 12px 28px rgba(255, 100, 24, .22); }
+        .footer {
+            position: relative; margin-top: 0; padding: 52px 0 26px;
+            background: linear-gradient(180deg, rgba(12,10,8,.32), #090807 26%);
+            border-top: 1px solid transparent;
+        }
+        .footer::before {
+            content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+            background: linear-gradient(90deg, var(--ember), var(--gold), var(--orange));
+            box-shadow: 0 0 24px rgba(255, 104, 26, .35);
+        }
+        .footer-content { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 30px; text-align: left; align-items: start; }
+        .footer-logo { justify-content: flex-start; color: var(--paper); }
+        .footer-text { color: #80746b; grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.07); padding-top: 20px; }
+        .footer-column h3 { color: var(--orange); margin: 4px 0 16px; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; }
+        .footer-column a { display: block; width: fit-content; margin: 10px 0; color: #b7aaa0; font-size: .88rem; text-decoration: none; transition: color .2s, transform .2s; }
+        .footer-column a:hover { color: var(--gold); transform: translateX(3px); }
+        .footer-brand-copy { max-width: 300px; margin-top: 14px; color: #a99c91; font-size: .88rem; }
+        .footer-slogan { margin-top: 12px; color: var(--orange); font-size: .67rem; font-weight: 800; letter-spacing: .18em; }
+        .modal-content { background: linear-gradient(145deg, #1b1410, #100c09); border-color: rgba(255, 151, 57, .26); }
+        .modal-header { border-bottom-color: rgba(255,255,255,.08); }
+        .modal-title { color: var(--paper); }
+        .modal-subtitle, .modal-description { color: #b5a89d; }
+        .skill-tag { color: #ffd594; background: rgba(255, 116, 27, .1); }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(var(--ember), var(--gold)); }
+        ::-webkit-scrollbar-thumb:hover { background: var(--orange); }
+        @keyframes orbit-spin { to { rotate: 1turn; } }
+        @media (max-width: 768px) {
+            .hero-section { min-height: 76vh; }
+            .footer-content { grid-template-columns: 1fr 1fr; gap: 26px 18px; }
+            .footer-text { text-align: left; }
+        }
+        @media (max-width: 576px) {
+            .hero-title { font-size: clamp(2.8rem, 13vw, 4rem); }
+            .footer-content { grid-template-columns: 1fr 1fr; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        }
     </style>
 </head>
 <body>
@@ -986,13 +1153,32 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Ember-style multi-column footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <a href="#" class="logo footer-logo"><span class="logo-mark">&lt;</span>CAFÉ<span class="logo-slash">/</span><span class="logo-mark">&gt;</span></a>
+                <div class="footer-brand">
+                    <a href="#home" class="logo footer-logo"><span class="logo-mark">&lt;</span>CAFÉ<span class="logo-slash">/</span><span class="logo-mark">&gt;</span></a>
+                    <p class="footer-brand-copy">A growing collection of learning milestones, skills, and creative work.</p>
+                    <div class="footer-slogan">CREATE · BUILD · INSPIRE</div>
+                </div>
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="#home">Home</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Community</h3>
+                    <a href="https://github.com/CAFE2l" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://x.com/ct_cafe87877" target="_blank" rel="noopener">X / Twitter</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Say hello</h3>
+                    <a href="mailto:gutiajs@gmail.com">gutiajs@gmail.com</a>
+                    <a href="https://api.whatsapp.com/send/?phone=5541996713782" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
                 <div class="footer-text">
-                    <p>© 2025 Professional Portfolio. All rights reserved.</p>
+                    <p>© 2026 Gabriel Felipe · All rights reserved.</p>
                 </div>
             </div>
         </div>
@@ -1801,6 +1987,33 @@
             CertificateRenderer.render();
             setupEventListeners();
         });
+    </script>
+    <script>
+        (() => {
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+            const attachCardMotion = (root = document) => {
+                root.querySelectorAll('.certificate-card').forEach((card) => {
+                    if (card.dataset.emberReady) return;
+                    card.dataset.emberReady = 'true';
+                    if (!finePointer || reducedMotion) return;
+                    card.addEventListener('pointermove', (event) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = (event.clientX - rect.left) / rect.width;
+                        const y = (event.clientY - rect.top) / rect.height;
+                        card.style.setProperty('--pointer-x', `${x * 100}%`);
+                        card.style.setProperty('--pointer-y', `${y * 100}%`);
+                        card.style.transform = `perspective(950px) rotateX(${(0.5 - y) * 5}deg) rotateY(${(x - 0.5) * 7}deg) translateY(-7px)`;
+                    });
+                    card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+                });
+            };
+            const container = document.getElementById('certificates-container');
+            if (container && 'MutationObserver' in window) {
+                new MutationObserver(() => attachCardMotion(container)).observe(container, { childList: true });
+            }
+            document.addEventListener('DOMContentLoaded', () => attachCardMotion());
+        })();
     </script>
 </body>
 </html>

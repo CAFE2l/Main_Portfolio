@@ -291,6 +291,8 @@ const as=$$('.links a[href^="#"]');if('IntersectionObserver'in window){const o=n
   '.flip{display:block;position:relative;z-index:2;aspect-ratio:63/88;perspective:1400px;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}' +
   '.flip-in{transition:none!important;will-change:transform}' +
   '.flip:active{cursor:grabbing}' +
+  '#about{overflow-x:clip}' +
+  '.face{isolation:isolate}' +
   '.face{border-radius:24px;border:4px solid transparent;' +
     'background:linear-gradient(150deg,#30231a,#141414) padding-box,conic-gradient(from var(--fa),#ffb347,#ffe580,#ff6a00,#fff2b0,#ff6a00,#ffe580,#ffb347) border-box;' +
     'animation:gxfoil 6s linear infinite;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 40px rgba(255,106,0,.25)}' +
@@ -365,9 +367,11 @@ const as=$$('.links a[href^="#"]');if('IntersectionObserver'in window){const o=n
     });
 
     /* ---------- audio (Web Audio, no files) ---------- */
-    var AC, master, nbuf, muted = false;
+    var AC, master, nbuf, muted = false, armed = false;
+    ['pointerdown', 'keydown'].forEach(function (ev) { addEventListener(ev, function () { armed = true; }, { capture: true, once: true }); });
     try { muted = localStorage.getItem('gxmute') === '1'; } catch (e) {}
     function ctx() {
+      if (!armed) return null;
       if (!AC) {
         try {
           AC = new (window.AudioContext || window.webkitAudioContext)();
@@ -529,7 +533,8 @@ const as=$$('.links a[href^="#"]');if('IntersectionObserver'in window){const o=n
       var av = Math.abs(vel);
       if (!still) {
         var b = Math.min(3, av / 350);
-        inner.style.filter = b > .3 ? 'blur(' + b.toFixed(1) + 'px)' : '';
+        /* blur goes on the parent: a filter on .flip-in would flatten preserve-3d and break backface-visibility */
+        flip.style.filter = b > .3 ? 'blur(' + b.toFixed(1) + 'px)' : '';
         flip.style.setProperty('--sl', Math.min(1, av / 700).toFixed(2));
         flip.classList.toggle('flipping', av > 200);
         if (!hovering && !drag && !flying && now - lastAct > 7000) spin(360);
@@ -549,7 +554,7 @@ const as=$$('.links a[href^="#"]');if('IntersectionObserver'in window){const o=n
   var orb = $('#orbit'), oi = $('#orbit-in');
   if (orb && oi) {
     /* bigger rings (variable lives in your original script's global scope) */
-    try { if (typeof rings !== 'undefined' && rings.length > 2) { rings[0].r = .34; rings[1].r = .42; rings[2].r = .49; } } catch (e) {}
+    try { if (typeof rings !== 'undefined' && rings.length > 2) { var big = innerWidth > 760; rings[0].r = big ? .34 : .29; rings[1].r = big ? .42 : .37; rings[2].r = big ? .49 : .43; } } catch (e) {}
 
     /* heat-distortion filter */
     if (!still) {
@@ -588,5 +593,6 @@ const as=$$('.links a[href^="#"]');if('IntersectionObserver'in window){const o=n
       } else lraf = requestAnimationFrame(lines);
     }
   }
-})();</script>
+})();
+</script>
 </body></html>

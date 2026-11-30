@@ -45,7 +45,6 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 .hero h1 span{display:block;background:linear-gradient(100deg,#ff6b2a,#ffaf4b 55%,#ffe39a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{max-width:520px;color:#b6b5af}
 .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.soc a{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;color:#b1b0aa;font:600 .69rem "DM Mono";transition:.2s}.soc a:hover{color:var(--y);border-color:rgba(255,172,66,.5);transform:translateY(-3px)}.soc img{width:22px;height:22px;object-fit:contain}
 .ci .ci-l{display:flex;align-items:center;gap:12px;min-width:0}.ci .ci-ic{width:22px;height:22px;object-fit:contain;flex:none}
 /* hero stage — canvas atmosphere + single floating mascot */
 .hero-art{position:relative;display:flex;flex-direction:column;align-items:center;gap:22px;width:100%;min-width:0}
@@ -69,8 +68,6 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 .id-status::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid rgba(52,211,153,.65);animation:id-pulse 1.8s ease-out infinite}
 .id-btn strong{display:block;font-size:.82rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.id-btn small{display:block;color:var(--muted);font-size:.68rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.id-btn span.t{flex:1;min-width:0}
 .id .chev{flex:none;transition:transform .35s cubic-bezier(.22,1,.36,1);color:var(--o2)}.id.open .chev{transform:rotate(180deg)}
-.id-mute{flex:none;width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(255,196,107,.22);border-radius:10px;background:rgba(255,122,24,.06);color:var(--y);font-size:.85rem;transition:border-color .2s,background .2s,opacity .2s}
-.id-mute:hover{border-color:rgba(255,122,24,.6);background:rgba(255,122,24,.14)}.id-mute[aria-pressed="false"]{opacity:.5;color:#9c968c}
 .id-panel{max-height:0;opacity:0;transform:translateY(-10px);filter:blur(6px);overflow:hidden;pointer-events:none;transition:max-height .35s cubic-bezier(.22,1,.36,1),opacity .35s cubic-bezier(.22,1,.36,1),transform .35s cubic-bezier(.22,1,.36,1),filter .35s cubic-bezier(.22,1,.36,1)}
 .id.open .id-panel{max-height:460px;opacity:1;transform:none;filter:none;pointer-events:auto}
 .id-in{position:relative;overflow:hidden;margin:8px;padding:18px;border:1px solid rgba(255,196,107,.22);border-radius:18px;background:linear-gradient(145deg,rgba(255,122,24,.09),rgba(10,10,10,.92))}
@@ -153,7 +150,6 @@ body{isolation:isolate}
 .id-stats div{transition:background .25s,border-color .25s,transform .25s}.id-stats div:hover{background:linear-gradient(140deg,rgba(255,151,66,.12),rgba(255,255,255,.025));transform:translateY(-2px)}
 .links a{position:relative;transition:color .2s,opacity .2s}.links a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:linear-gradient(90deg,var(--o),var(--y));transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}.links a:hover::after,.links a:focus-visible::after{transform:scaleX(1)}
 .btn{position:relative;overflow:hidden;transition:transform .22s var(--ease),box-shadow .25s,border-color .25s,background .25s}.btn:active{transform:translateY(0) scale(.98)}.btn.p:hover{box-shadow:0 12px 32px rgba(255,107,42,.28),0 0 0 1px rgba(255,225,171,.18) inset}
-.soc a{transition:color .2s,border-color .2s,background .2s,transform .2s var(--ease),box-shadow .2s}.soc a:hover{background:rgba(255,151,66,.09);box-shadow:0 8px 24px rgba(255,111,42,.12)}
 .proj{--card-rx:0deg;--card-ry:0deg;isolation:isolate;transform:perspective(1000px) rotateX(var(--card-rx)) rotateY(var(--card-ry));transform-style:preserve-3d;transition:border-color .3s,transform .32s var(--ease),box-shadow .32s}
 .proj::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--mx,50%) var(--my,35%),rgba(255,226,174,.15),transparent 48%),linear-gradient(135deg,rgba(255,167,92,.08),transparent 45%);transition:opacity .25s}
 .proj:hover,.proj:focus-within{border-color:rgba(255,177,97,.42);transform:perspective(1000px) rotateX(var(--card-rx)) rotateY(var(--card-ry)) translateY(-4px);box-shadow:0 22px 48px rgba(0,0,0,.25),0 8px 28px rgba(255,107,42,.065)}.proj:hover::before,.proj:focus-within::before{opacity:1}
@@ -233,7 +229,6 @@ body{isolation:isolate}
 <h1 data-i="h1">Ideias que viram <span>experiências digitais.</span></h1>
 <p class="lead" data-i="sub">Sou Gabriel, desenvolvedor full-stack e criador digital. Construo produtos úteis, interfaces expressivas e experiências feitas para serem lembradas.</p>
 <div class="acts"><a class="btn p" href="#projects"><span data-i="b_work">Explorar projetos</span>↘</a><a class="btn" href="#contact"><span data-i="b_talk">Falar comigo</span>↗</a><a class="btn" href="./HTML/curriculo.html" target="_blank" rel="noopener"><span data-i="b_cv">Ver currículo</span>＋</a></div>
-<div class="soc"><a href="https://github.com/CAFE2l" target="_blank" rel="noopener" aria-label="GitHub"><img src="./icons/github.png" alt="" width="22" height="22"></a><a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="./icons/LinkedIn.png" alt="" width="22" height="22"></a><a href="https://x.com/ct_cafe87877" target="_blank" rel="noopener" aria-label="Twitter"><img src="./icons/Twitter.png" alt="" width="22" height="22"></a><a href="https://www.youtube.com/@CAFE_ct/streams" target="_blank" rel="noopener" aria-label="YouTube"><img src="./icons/Youtube.png" alt="" width="22" height="22"></a><a href="mailto:gutiajs@gmail.com" aria-label="Gmail"><img src="./icons/Gmail.png" alt="" width="22" height="22"></a><a href="https://api.whatsapp.com/send/?phone=5541996713782" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="./icons/Whatsapp.png" alt="" width="22" height="22"></a></div>
 </div>
 <div class="hero-art rv" id="art">
 <div class="fire-stage" id="stage">
@@ -244,13 +239,12 @@ body{isolation:isolate}
 <div class="id" id="id">
 <div class="id-top">
 <button class="id-btn" type="button" aria-expanded="false" aria-controls="id-panel"><span class="id-avatar"><img src="./IMG/pfp.jpg" alt="Foto de Gabriel Felipe" onerror="this.style.visibility='hidden'"><i class="id-status" aria-hidden="true"></i></span><span class="t"><strong>Gabriel Felipe</strong><small>Full-stack · Curitiba, PR</small></span><span class="chev">▾</span></button>
-<button class="id-mute" id="id-mute" type="button" aria-pressed="true" aria-label="Silenciar som" title="Silenciar som">♫</button>
 </div>
 <div class="id-panel" id="id-panel" aria-hidden="true">
 <div class="id-in"><h3>Gabriel Felipe</h3>
 <p class="id-bio" data-i="id_bio">Desenvolvedor full-stack e criador digital. Transformo ideias em interfaces rápidas, acessíveis e com personalidade — sempre com atenção a quem está do outro lado da tela.</p>
 <div class="id-stats"><div><b data-count="1" data-suf="+">0</b><span data-i="id_years">anos de experiência</span></div><div><b data-count="6" data-suf="+">0</b><span data-i="id_proj">projetos criados</span></div></div>
-<div class="id-social" role="group" aria-label="Redes sociais"><a href="https://github.com/CAFE2l" target="_blank" rel="noopener" aria-label="GitHub"><img src="./icons/github.png" alt=""></a><a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="./icons/LinkedIn.png" alt=""></a><a href="https://x.com/ct_cafe87877" target="_blank" rel="noopener" aria-label="X"><img src="./icons/Twitter.png" alt=""></a><a href="https://www.youtube.com/@CAFE_ct/streams" target="_blank" rel="noopener" aria-label="YouTube"><img src="./icons/Youtube.png" alt=""></a></div>
+<div class="id-social" role="group" aria-label="Redes sociais"><a href="https://github.com/CAFE2l" target="_blank" rel="noopener" aria-label="GitHub"><img src="./icons/github.png" alt=""></a><a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="./icons/LinkedIn.png" alt=""></a><a href="https://x.com/ct_cafe87877" target="_blank" rel="noopener" aria-label="X"><img src="./icons/Twitter.png" alt=""></a><a href="https://www.youtube.com/@CAFE_ct/streams" target="_blank" rel="noopener" aria-label="YouTube"><img src="./icons/Youtube.png" alt=""></a><a href="mailto:gutiajs@gmail.com" aria-label="Gmail"><img src="./icons/Gmail.png" alt=""></a><a href="https://api.whatsapp.com/send/?phone=5541996713782" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="./icons/Whatsapp.png" alt=""></a></div>
 </div></div>
 </div></div>
 </div></section>
@@ -356,34 +350,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.con
 let AC,soundEnabled=false;function tone(f,t0,d,v=.08){const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.setValueAtTime(f[0],t0);o.frequency.exponentialRampToValueAtTime(f[1],t0+d);g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(v,t0+.02);g.gain.exponentialRampToValueAtTime(.0001,t0+d);o.connect(g).connect(AC.destination);o.start(t0);o.stop(t0+d+.05)}
 function sfx(open){if(!soundEnabled)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();const t=AC.currentTime;if(open){tone([420,760],t,.16,.045);tone([760,520],t+.11,.16,.035)}else{tone([680,410],t,.13,.04)}}catch(e){}}
 const soundToggle=$('#sound-toggle');soundToggle.addEventListener('click',()=>{soundEnabled=!soundEnabled;soundToggle.setAttribute('aria-pressed',String(soundEnabled));soundToggle.setAttribute('aria-label',soundEnabled?'Desativar som':'Ativar som');soundToggle.title=soundEnabled?'Desativar som':'Ativar som';soundToggle.textContent=soundEnabled?'♫':'♪';if(soundEnabled)try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){}});
-/* profile card: dropdown + Web Audio pop */
-const id=$('#id'),idb=id.querySelector('.id-btn'),idPanel=$('#id-panel'),idMute=$('#id-mute');
+/* profile card: dropdown */
+const id=$('#id'),idb=id.querySelector('.id-btn'),idPanel=$('#id-panel');
 const idReduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function count(scope){(scope||document).querySelectorAll('[data-count]').forEach(el=>{if(el.dataset.counted)return;el.dataset.counted='1';const n=+el.dataset.count,s=el.dataset.suf||'';if(idReduced){el.textContent=n+s;return}const t0=performance.now();(function f(t){const p=Math.min((t-t0)/900,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)})}
-const idSound=(()=>{
-  let ctx,enabled;
-  try{const saved=localStorage.getItem('cafe:idSound');enabled=saved===null?!idReduced:saved==='1'}catch(e){enabled=!idReduced}
-  function play(open){
-    if(!enabled||idReduced)return;
-    const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;
-    try{
-      ctx=ctx||new Audio();if(ctx.state==='suspended')ctx.resume();
-      const t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();
-      o.type='sine';o.frequency.setValueAtTime(open?600:900,t);o.frequency.exponentialRampToValueAtTime(open?900:400,t+.08);
-      g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.15,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.08);
-      o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.09);
-    }catch(e){}
-  }
-  function toggle(){enabled=!enabled;try{localStorage.setItem('cafe:idSound',enabled?'1':'0')}catch(e){}return enabled}
-  return {play,toggle,isEnabled:()=>enabled};
-})();
-function paintMute(){const on=idSound.isEnabled();idMute.setAttribute('aria-pressed',String(on));idMute.setAttribute('aria-label',on?'Silenciar som':'Ativar som');idMute.title=on?'Silenciar som':'Ativar som';idMute.textContent=on?'♫':'♪'}
 if('inert'in idPanel)idPanel.inert=true;
 function setProfileOpen(open,returnFocus){id.classList.toggle('open',open);idb.setAttribute('aria-expanded',String(open));idPanel.setAttribute('aria-hidden',String(!open));if('inert'in idPanel)idPanel.inert=!open;if(open)count(idPanel);else if(returnFocus)idb.focus()}
-function toggleProfile(open,returnFocus){if(id.classList.contains('open')===open)return;setProfileOpen(open,returnFocus);idSound.play(open)}
+function toggleProfile(open,returnFocus){if(id.classList.contains('open')===open)return;setProfileOpen(open,returnFocus)}
 idb.addEventListener('click',()=>toggleProfile(!id.classList.contains('open'),false));
-idMute.addEventListener('click',e=>{e.stopPropagation();idSound.toggle();paintMute()});
-paintMute();
 document.addEventListener('click',e=>{if(!id.contains(e.target))toggleProfile(false,false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&id.classList.contains('open'))toggleProfile(false,true)});
 /* pointer parallax for orbit only — hero parallax lives in hero-canvas.js */

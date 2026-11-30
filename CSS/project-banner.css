@@ -1,0 +1,84 @@
+/* ============================================
+   ProjectBanner — shared by cards, modal and preview.
+   Proportion comes from data; no fixed heights.
+   ============================================ */
+
+.pbn {
+    --pbn-ratio: 1.7777777778; /* 16/9 fallback while the image loads */
+    --pbn-max-height: none;
+    --pbn-src: none;
+    position: relative;
+    width: 100%;
+    aspect-ratio: var(--pbn-ratio);
+    overflow: hidden;
+    background: #17181a;
+    isolation: isolate;
+}
+
+.pbn-img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* never crops, even if stored dimensions are stale */
+    opacity: 0;
+    transition: opacity .35s ease, transform .35s cubic-bezier(.2,.8,.2,1);
+}
+
+.pbn.is-loaded .pbn-img { opacity: 1; }
+
+/* Skeleton with the same proportion as the final banner. */
+.pbn::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    opacity: 1;
+    pointer-events: none;
+    background: linear-gradient(105deg, rgba(255,255,255,.02) 20%, rgba(255,180,95,.075) 45%, rgba(255,255,255,.02) 70%);
+    background-size: 220% 100%;
+    animation: pbn-shimmer 1.5s linear infinite;
+    transition: opacity .35s ease;
+}
+
+.pbn.is-loaded::after { opacity: 0; }
+.pbn.pbn--error::after { opacity: 0; }
+
+/* Blurred backdrop only for extreme ratios: keeps the whole image visible
+   without black bars around it. */
+.pbn-bg {
+    position: absolute;
+    z-index: 0;
+    inset: -8%;
+    display: none;
+    background-image: var(--pbn-src);
+    background-size: cover;
+    background-position: center;
+    filter: blur(22px) saturate(1.15);
+    transform: scale(1.06);
+    opacity: .62;
+}
+
+/* Variants: the cap applies only to extreme/tall banners, never to normal ones. */
+.pbn--card { --pbn-max-height: 340px; }
+.pbn--modal { --pbn-max-height: 50svh; }
+.pbn--preview { --pbn-max-height: 380px; }
+
+.pbn--contain, .pbn--tall { max-height: var(--pbn-max-height); }
+.pbn--contain .pbn-bg, .pbn--tall .pbn-bg { display: block; }
+.pbn--contain .pbn-img, .pbn--tall .pbn-img { filter: drop-shadow(0 10px 26px rgba(0,0,0,.4)); }
+
+/* Restrained hover zoom: no crop at rest, max 1.03 on hover. */
+.proj:hover .pbn--card .pbn-img { transform: scale(1.03); }
+
+@keyframes pbn-shimmer {
+    from { background-position: 120% 0; }
+    to { background-position: -120% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pbn-img, .pbn::after { transition-duration: .01ms !important; }
+    .pbn::after { animation: none; }
+    .proj:hover .pbn--card .pbn-img { transform: none; }
+}

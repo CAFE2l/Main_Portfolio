@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prévia de banner · CAFÉ</title>
+<link rel="stylesheet" href="../CSS/project-banner.css">
+<style>
+:root{color-scheme:dark;--o:#ff6b2a;--o2:#ff9b37;--y:#ffd36a;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}body{margin:0;background:#090a0b;color:#f7f4ee;font:400 1rem/1.6 Manrope,system-ui,sans-serif}
+.wrap{width:min(1100px,calc(100% - 32px));margin:40px auto}
+h1{font:600 2rem "Space Grotesk",sans-serif;letter-spacing:-.04em;margin:0 0 6px}
+p{color:#a6a7a1;font-size:.86rem}
+.panel{margin-top:24px;padding:20px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.025)}
+label{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid rgba(255,180,95,.35);border-radius:12px;background:rgba(255,107,42,.08);color:var(--y);cursor:pointer;font-size:.8rem}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;margin-top:20px}
+.card{border:1px solid rgba(255,255,255,.1);border-radius:22px;overflow:hidden;background:#151718}
+.card>div:last-child{padding:16px}
+.card h2{margin:0;font:600 1.1rem "Space Grotesk",sans-serif}
+.meta{margin-top:10px;font:500 .68rem "DM Mono",monospace;color:#bdbcb5}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Prévia de banner</h1>
+<p>Este é o mesmo componente <code>ProjectBanner</code> usado nos cards e no modal. Escolha uma imagem para medir as dimensões e ver o modo automático (contain com fundo desfocado em proporções extremas).</p>
+<div class="panel">
+<label for="file">Escolher banner…</label><input type="file" id="file" accept="image/*">
+<div class="grid">
+<div class="card" id="card-preview"></div>
+<div class="card" id="modal-preview"></div>
+</div>
+</div>
+</div>
+<script src="../JAVASCRIPT/project-banner.js"></script>
+<script>
+(function(){
+  var input=document.getElementById('file'),card=document.getElementById('card-preview'),modal=document.getElementById('modal-preview');
+  function render(src,width,height,label){
+    var info=label+' · '+width+'x'+height+' · '+(width/height).toFixed(3)+(window.ProjectBanner.isExtremeRatio(width/height)?' · contain':' · full');
+    [[card,'card'],[modal,'modal']].forEach(function(pair){
+      var host=pair[0],variant=pair[1];
+      host.replaceChildren();
+      host.appendChild(window.ProjectBanner.create({src:src,alt:'Prévia do banner',width:width,height:height,variant:variant,sizes:'100vw'}));
+      var heading=document.createElement('h2');heading.textContent=variant==='card'?'Card da grade':'Modal de detalhes';host.appendChild(heading);
+      var meta=document.createElement('div');meta.className='meta';meta.textContent=info;host.appendChild(meta);
+    });
+  }
+  input.addEventListener('change',function(){
+    var file=input.files&&input.files[0];if(!file)return;
+    var url=URL.createObjectURL(file),probe=new Image();
+    probe.onload=function(){render(url,probe.naturalWidth,probe.naturalHeight,file.name)};
+    probe.src=url;
+  });
+  render('../IMG/projects/linkwave.jpg',1088,1445,'linkwave.jpg');
+})();
+</script>
+</body>
+</html>

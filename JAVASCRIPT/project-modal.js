@@ -33,7 +33,7 @@
         energyos: {
             image: './IMG/projects/waveos-wide.png',
             githubUrl: 'https://github.com/CAFE2l/Productivity-App',
-            liveUrl: null, // TODO: URL real do site do EnergyOS
+            liveUrl: 'https://energyos-tan.vercel.app',
             pt: {
                 longDescription: 'O EnergyOS é um sistema operacional de produtividade que roda direto no navegador. Ele nasceu para resolver um problema comum: tarefas, notas e rotinas espalhadas por dezenas de ferramentas, sem uma visão clara do que importa. A proposta é reunir tudo em um único espaço de trabalho, rápido de abrir e simples de usar, com dados sincronizados e uma interface que ajuda a manter o foco. O projeto combina um frontend em React com uma API em Node.js e persistência em MongoDB, além de uma área de planos com Stripe.',
                 features: [
@@ -66,7 +66,7 @@
         cafestore: {
             image: './IMG/projects/cafe_store-wide.png',
             githubUrl: null, // TODO: URL real do repositório do CAFÉ STORE
-            liveUrl: 'https://e-commerce-landing-page-lime.vercel.app/',
+            liveUrl: 'https://cafe-store-one.vercel.app',
             pt: {
                 longDescription: 'O CAFÉ STORE é uma presença digital completa para pequenos negócios que precisam vender e se posicionar online. O problema enfrentado por esses negócios é a falta de um site profissional, rápido e que realmente converta visitantes em clientes. Este projeto entrega sites institucionais, landing pages e experiências de compra com identidade visual consistente, conteúdo fácil de atualizar e foco em performance. A arquitetura usa PHP e MySQL no backend, Tailwind para a interface e Firebase para recursos em tempo real.',
                 features: [
@@ -132,7 +132,7 @@
         linkwave: {
             image: './IMG/projects/linkwave-wide.png',
             githubUrl: 'https://github.com/CAFE2l/LinkWave',
-            liveUrl: 'https://linkwave.ct.ws',
+            liveUrl: 'https://linkwave-last.vercel.app/',
             pt: {
                 longDescription: 'O LinkWave resolve a dificuldade de criadores, influenciadores e streamers de reunir todos os seus links em um só lugar. Em vez de múltiplas mensagens e perfis espalhados, ele oferece uma página única, elegante e fácil de compartilhar, onde o público encontra conteúdos, redes sociais e projetos. A aplicação conta com painel de gestão, personalização de aparência e estatísticas de acesso, construída com PHP, MySQL, Tailwind e autenticação via Firebase.',
                 features: [

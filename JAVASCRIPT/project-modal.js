@@ -31,7 +31,7 @@
     // TODO: replace null URLs below with the real ones when available.
     const PROJECTS = {
         energyos: {
-            image: './IMG/projects/waveos.png',
+            image: './IMG/projects/waveos-wide.png',
             githubUrl: 'https://github.com/CAFE2l/Productivity-App',
             liveUrl: null, // TODO: URL real do site do EnergyOS
             pt: {
@@ -64,7 +64,7 @@
         },
 
         cafestore: {
-            image: './IMG/projects/cafe_store.png',
+            image: './IMG/projects/cafe_store-wide.png',
             githubUrl: null, // TODO: URL real do repositório do CAFÉ STORE
             liveUrl: 'https://e-commerce-landing-page-lime.vercel.app/',
             pt: {
@@ -97,7 +97,7 @@
         },
 
         todo: {
-            image: './IMG/projects/study-overlay.png',
+            image: './IMG/projects/study-overlay-wide.png',
             githubUrl: 'https://github.com/CAFE2l/To-do_list',
             liveUrl: 'https://to-do-list-three-eta-84.vercel.app/',
             pt: {
@@ -130,7 +130,7 @@
         },
 
         linkwave: {
-            image: './IMG/projects/linkwave.jpg',
+            image: './IMG/projects/linkwave-wide.png',
             githubUrl: 'https://github.com/CAFE2l/LinkWave',
             liveUrl: 'https://linkwave.ct.ws',
             pt: {
@@ -163,7 +163,7 @@
         },
 
         samptech: {
-            image: './IMG/projects/samptech.jpg',
+            image: './IMG/projects/samptech-wide.png',
             githubUrl: 'https://github.com/CAFE2l/samptechPHP',
             liveUrl: 'https://samptech-link-tree.vercel.app/',
             pt: {
@@ -196,7 +196,7 @@
         },
 
         streampix: {
-            image: './IMG/projects/streampix.png',
+            image: './IMG/projects/streampix-wide.png',
             githubUrl: 'https://github.com/CAFE2l/Stream_Pix',
             liveUrl: 'https://stream-pix-ashy.vercel.app/',
             pt: {

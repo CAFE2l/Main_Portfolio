@@ -1,19 +1,22 @@
 // ============================================
 // ProjectBanner — reusable banner component (vanilla JS).
 // Used by the project cards, the detail modal and the preview page.
-// The banner is never cropped: its box follows the real width/height ratio.
+// Cards follow the asset ratio; modal covers are forced horizontal (21:9,
+// 16:9 on small screens) and always fill the box with object-fit: cover.
 // ============================================
 
 (function () {
     'use strict';
 
-    // Easy-to-tune limits for unusual banner proportions.
+    // Easy-to-tune limits and forced modal framing.
     const LIMITS = {
-        MIN_ASPECT_RATIO: 1,          // narrower than 1:1 -> contain + blurred backdrop
-        MAX_ASPECT_RATIO: 21 / 9,     // wider than 21:9 -> contain + blurred backdrop
-        MODAL_MAX_HEIGHT_VH: 50,      // modal banner cap (mirrored in project-banner.css)
-        CARD_MAX_HEIGHT_PX: 340,      // card banner cap (mirrored in project-banner.css)
-        PREVIEW_MAX_HEIGHT_PX: 380    // preview banner cap (mirrored in project-banner.css)
+        MIN_ASPECT_RATIO: 1,          // narrower than 1:1 -> blurred backdrop fallback
+        MAX_ASPECT_RATIO: 21 / 9,     // wider than 21:9 -> blurred backdrop fallback
+        MODAL_RATIO: 21 / 9,          // full-bleed cinematic cover
+        MOBILE_MODAL_RATIO: 16 / 9,   // slightly taller on small screens
+        MODAL_MAX_HEIGHT_VH: 50,      // retained for unusual preview framing
+        CARD_MAX_HEIGHT_PX: 340,
+        PREVIEW_MAX_HEIGHT_PX: 380
     };
 
     function isExtremeRatio(ratio) {
@@ -26,11 +29,16 @@
         return LIMITS.CARD_MAX_HEIGHT_PX;
     }
 
+    function displayRatio(variant, ratio) {
+        if (variant !== 'modal') return ratio;
+        return window.matchMedia && window.matchMedia('(max-width: 720px)').matches
+            ? LIMITS.MOBILE_MODAL_RATIO
+            : LIMITS.MODAL_RATIO;
+    }
+
     /**
-     * Recomputes the framing after the element is in the DOM (or on resize).
-     * Normal banners keep their exact aspect-ratio. Extreme or too-tall banners
-     * get a height cap plus a blurred backdrop; the image itself is always
-     * object-fit: contain, so no pixel is ever cropped.
+     * Recomputes framing after insertion and on resize. Modal covers are always
+     * horizontal and cover their box; cards keep the generated asset ratio.
      */
     function refresh(wrap) {
         const image = wrap.querySelector('.pbn-img');
@@ -38,16 +46,14 @@
         const height = Number(wrap.dataset.height) || (image && image.naturalHeight) || 0;
         if (!width || !height) return;
 
-        const ratio = width / height;
-        wrap.style.setProperty('--pbn-ratio', String(ratio));
-
+        const sourceRatio = width / height;
         const variant = wrap.dataset.variant || 'card';
+        const ratio = displayRatio(variant, sourceRatio);
         const availableWidth = wrap.clientWidth || 0;
-        // Cards follow the banner's exact height: only extreme ratios get capped.
-        // The modal/preview cap also applies to tall-but-normal proportions.
-        const exceedsCap = variant !== 'card' && availableWidth > 0 && availableWidth / ratio > capFor(variant) + 1;
+        const exceedsCap = variant === 'preview' && availableWidth > 0 && availableWidth / ratio > capFor(variant) + 1;
 
-        wrap.classList.toggle('pbn--contain', isExtremeRatio(ratio));
+        wrap.style.setProperty('--pbn-ratio', String(ratio));
+        wrap.classList.toggle('pbn--contain', variant !== 'modal' && isExtremeRatio(sourceRatio));
         wrap.classList.toggle('pbn--tall', exceedsCap);
     }
 

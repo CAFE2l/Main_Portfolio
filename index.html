@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="./CSS/project-banner.css">
 <style>
 :root{color-scheme:dark;--bg:#0A0A0A;--ink:#F5F0E8;--muted:#a6a7a1;--line:rgba(245,240,232,.12);--o:#FF7A18;--o2:#FF9B37;--y:#FFC46B;--max:1240px;--gutter:24px;--section-y:120px;--ease:cubic-bezier(.2,.8,.2,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px;scroll-snap-type:y proximity}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 77% 9%,rgba(255,104,37,.13),transparent 30%),radial-gradient(ellipse at 8% 45%,rgba(255,192,78,.06),transparent 30%)}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}img{max-width:100%;display:block}
@@ -255,6 +255,50 @@ body{isolation:isolate}
 .pm-modal.is-open .pm-stagger{opacity:1;transform:none;transition-delay:calc(90ms + var(--i,0)*65ms)}
 @media(max-width:720px){.pm-modal{padding:0;align-items:end}.pm-dialog{width:100%;max-width:none;height:auto;max-height:92svh;border-radius:24px 24px 0 0;border-bottom:0}.pm-banner-badges{left:14px;right:60px;bottom:12px}.pm-body{padding:18px 20px 22px}.pm-features ul{grid-template-columns:1fr}.pm-actions{padding:12px 20px;flex-direction:column}.pm-btn{width:100%}}
 @media(prefers-reduced-motion:reduce){.pm-modal.is-open .pm-stagger{transition-delay:0ms!important}.pm-close:hover{transform:none}}
+/* ===== Zoom-scroll section transitions (pure CSS scroll-driven animations) ===== */
+/* Tuning knobs — tweak freely */
+:root{--zoom-blur:.65rem;--zoom-scale-in:.85;--zoom-scale-out:1.08}
+/* Every section is at least a full screen so snapping lands on a proper beat;
+   sections shorter than the viewport (Certificates, Contact) get their content
+   centered instead of stretched */
+.hero,.section{scroll-snap-align:start}
+.section{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center}
+@supports (animation-timeline: view()){
+  /* Two animations on the same view() timeline: the content zooms/blurs in while
+     its section enters the viewport and out while it leaves. Unlike the CodePen
+     reference there is NO position:fixed layer — sections stay in normal flow,
+     so sections taller than 100vh (Projects, Journey) keep all content reachable.
+     zoom-out is declared last and only fills forwards, so during the plateau the
+     zoom-in end state (opacity 1 / transform none / filter none) wins — that rest
+     state is deliberate: used values of opacity:1 and filter:none keep the 3D
+     flip card and tech orbit preserve-3d contexts intact when nothing is animating. */
+  .content{
+    animation:zoom-in linear both,zoom-out linear forwards;
+    animation-timeline:view(),view();
+    animation-range:entry,exit
+  }
+}
+@keyframes zoom-in{
+  from{opacity:0;transform:scale(var(--zoom-scale-in));filter:blur(var(--zoom-blur))}
+  to{opacity:1;transform:none;filter:none}
+}
+@keyframes zoom-out{
+  from{opacity:1;transform:none;filter:none}
+  to{opacity:0;transform:scale(var(--zoom-scale-out));filter:blur(var(--zoom-blur))}
+}
+/* Fallback for browsers without scroll-driven animations (Firefox, Safari < 26):
+   the JS at the end of <body> adds .js-fade/.is-visible via IntersectionObserver.
+   The hidden state lives on .js-fade, so content stays visible if JS never runs. */
+@supports not (animation-timeline: view()){
+  .js-fade{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+  .js-fade.is-visible{opacity:1;transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  /* Disable the zoom effect and all snapping; content is simply there */
+  html{scroll-snap-type:none}
+  .content{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
+  .js-fade{opacity:1;transform:none;transition:none}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none;filter:none;will-change:auto}.hero-art,.flip-wrap,.orbit,.proj,.tc,.banner,.contact,.fire-parallax{translate:0 0!important;will-change:auto}.projects-aura{transform:none!important;will-change:auto}.proj:hover,.proj:focus-within,.tc:hover,.ci:hover{transform:none}}
 </style>
 </head>
@@ -282,7 +326,7 @@ body{isolation:isolate}
 </div></div></header>
 
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid">
+<section class="hero" id="home"><div class="content"><div class="wrap hero-grid">
 <div class="rv">
 <div class="kicker"><span data-i="kick">Portfólio {year} · disponível para projetos</span></div>
 <h1 data-i="h1">Ideias que viram <span>experiências digitais.</span></h1>
@@ -306,9 +350,9 @@ body{isolation:isolate}
 <div class="id-social" role="group" aria-label="Redes sociais"><a href="https://github.com/CAFE2l" target="_blank" rel="noopener" aria-label="GitHub"><img src="./icons/github.png" alt=""></a><a href="https://www.linkedin.com/in/gabriel-felipe-sabino-de-souza-ab05a630a/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="./icons/LinkedIn.png" alt=""></a><a href="https://x.com/ct_cafe87877" target="_blank" rel="noopener" aria-label="X"><img src="./icons/Twitter.png" alt=""></a><a href="https://www.youtube.com/@CAFE_ct/streams" target="_blank" rel="noopener" aria-label="YouTube"><img src="./icons/Youtube.png" alt=""></a><a href="mailto:gutiajs@gmail.com" aria-label="Gmail"><img src="./icons/Gmail.png" alt=""></a><a href="https://api.whatsapp.com/send/?phone=5541996713782" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="./icons/Whatsapp.png" alt=""></a></div>
 </div></div>
 </div></div>
-</div></section>
+</div></div></section>
 
-<section class="section" id="about"><div class="wrap">
+<section class="section" id="about"><div class="content"><div class="wrap">
 <div class="head rv"><div><span class="mono">Sobre</span><h2 class="title" data-i="a_title">Tecnologia com <em>intenção.</em></h2></div><p class="intro" data-i="a_intro">Transformo ideias complexas em produtos digitais claros, úteis e agradáveis de usar.</p></div>
 <div class="about">
 <div class="flip-wrap rv"><div class="flip" id="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Virar foto"><div class="flip-in">
@@ -320,14 +364,14 @@ body{isolation:isolate}
 <p data-i="a_p1">Tenho mais de um ano de experiência criando soluções web. Gosto de transformar ideias em interfaces intuitivas, acessíveis e funcionais, com atenção especial à experiência de quem usa.</p>
 <p data-i="a_p2">Minha jornada começou aos 15 anos. Desde então, venho estudando desenvolvimento, design e criação de conteúdo para construir projetos que resolvem problemas reais e conectam pessoas.</p>
 <div class="stats"><div class="stat-card"><b data-count="6" data-suf="+">6+</b><span data-i="s1">projetos publicados</span></div><div class="stat-card"><b data-count="10" data-suf="+">10+</b><span data-i="s2">clientes atendidos</span></div><div class="stat-card"><b data-count="1" data-suf="+">1+</b><span data-i="s3">ano de experiência</span></div><div class="stat-card"><b data-count="15" data-suf="+">15+</b><span data-i="s4">tecnologias usadas</span></div></div></div>
-</div></div></section>
+</div></div></div></section>
 
-<section class="section tk" id="skills"><div class="wrap tk-grid">
+<section class="section tk" id="skills"><div class="content"><div class="wrap tk-grid">
 <div class="rv"><span class="mono">Toolkit</span><h2 class="title" data-i="t_title">Ferramentas para <em>construir.</em></h2><p data-i="t_intro">Uma combinação prática de frontend, backend, dados e design — escolhida conforme o problema, não por tendência.</p><a class="btn" href="#projects"><span data-i="t_cta">Veja no trabalho</span>↘</a></div>
 <div class="orbit rv" id="orbit"><div class="orbit-in" id="orbit-in"><img class="o-fire" src="./IMG/fire.png" alt="Fogo com óculos no centro da órbita"></div></div>
-</div></section>
+</div></div></section>
 
-<section class="section" id="projects"><div class="projects-aura" aria-hidden="true"></div><div class="wrap">
+<section class="section" id="projects"><div class="projects-aura" aria-hidden="true"></div><div class="content"><div class="wrap">
 <div class="head rv"><div><span class="mono">Selected work</span><h2 class="title" data-i="p_title">Produtos em <em>movimento.</em></h2></div><p class="intro" data-i="p_intro">Projetos que mostram como desenho, código e propósito podem trabalhar juntos.</p></div>
 <div class="grid">
 <article class="proj rv" data-project="energyos" tabindex="0"><div class="card-banner" data-banner><img src="./IMG/projects/waveos-wide.png" alt="WaveOS" loading="lazy" onerror="this.style.display='none'"></div><div class="pb"><h3>EnergyOS</h3><p data-i="pj1">Um sistema operacional de produtividade que roda no navegador.</p><div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span></div><div class="pl"><a href="https://energyos-tan.vercel.app" target="_blank" rel="noopener">Ver projeto ↗</a><a href="https://github.com/CAFE2l/Productivity-App" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
@@ -338,22 +382,22 @@ body{isolation:isolate}
 <article class="proj rv" data-project="streampix" tabindex="0"><div class="card-banner" data-banner><img src="./IMG/projects/streampix-wide.png" alt="Stream Pix" loading="lazy" onerror="this.style.display='none'"></div><div class="pb"><h3>Stream Pix</h3><p data-i="pj6">Plataforma de alertas de doações via Pix para transmissões ao vivo.</p><div class="tags"><span>React</span><span>Node.js</span><span>TypeScript</span><span>Firebase</span></div><div class="pl"><a href="https://stream-pix-ashy.vercel.app/" target="_blank" rel="noopener">Ver projeto ↗</a><a href="https://github.com/CAFE2l/Stream_Pix" target="_blank" rel="noopener">GitHub ↗</a></div></div></article>
 </div>
 <div class="rv" style="margin-top:26px"><a class="btn" href="https://github.com/CAFE2l" target="_blank" rel="noopener"><span data-i="p_gh">Mais projetos no GitHub</span>↗</a></div>
-</div></section>
+</div></div></section>
 
-<section class="section tk" id="experience"><div class="wrap">
+<section class="section tk" id="experience"><div class="content"><div class="wrap">
 <div class="head rv"><div><span class="mono">Journey</span><h2 class="title" data-i="e_title">Aprendizado em <em>construção.</em></h2></div><p class="intro" data-i="e_intro">Uma trajetória guiada por prática, curiosidade e evolução constante.</p></div>
 <div class="tl">
 <article class="tc rv"><span class="mono">MAR 2025 — PRESENTE</span><h3>UI / UX Design</h3><div class="org">Alura · formação e prática</div><p data-i="x1">Criação de interfaces intuitivas, sistemas visuais e protótipos interativos para web e mobile.</p></article>
 <article class="tc rv"><span class="mono">JAN 2025 — PRESENTE</span><h3>Full-stack development</h3><div class="org">Alura · Curso em Vídeo · Mimo · SoloLearn</div><p data-i="x2">Desenvolvimento web com HTML, CSS, JavaScript, PHP e MySQL, com foco em interfaces responsivas e aplicações funcionais.</p></article>
 <article class="tc w rv"><span class="mono">MAR 2025 — PRESENTE</span><h3>Digital creator &amp; community</h3><div class="org">YouTube · X · Pinterest · LinkedIn · Telegram · Discord</div><p data-i="x3">Compartilho a jornada de desenvolvimento e participo de comunidades de aprendizado, criação e tecnologia.</p></article>
+</div>
+<div class="banner rv" style="margin-top:26px"><div><span class="mono">Learning archive</span><h2 data-i="c_title">44 marcos de aprendizado.</h2><p data-i="c_sub">Explore cursos, competências e certificados em uma coleção interativa.</p></div><a class="btn p" href="./HTML/certificados.html"><span data-i="c_cta">Abrir coleção</span>↗</a></div>
 </div></div></section>
 
-<section class="section" id="certificates"><div class="wrap"><div class="banner rv"><div><span class="mono">Learning archive</span><h2 data-i="c_title">44 marcos de aprendizado.</h2><p data-i="c_sub">Explore cursos, competências e certificados em uma coleção interativa.</p></div><a class="btn p" href="./HTML/certificados.html"><span data-i="c_cta">Abrir coleção</span>↗</a></div></div></section>
-
-<section class="section" id="contact"><div class="wrap contact">
+<section class="section" id="contact"><div class="content"><div class="wrap contact">
 <div class="rv"><span class="mono">Contact</span><h2 data-i="k_title">Vamos criar algo que importa.</h2><p data-i="k_sub">Aberto a projetos, oportunidades e conversas sobre tecnologia e criação digital.</p></div>
 <div class="rv"><a class="ci" href="mailto:gutiajs@gmail.com"><span class="ci-l"><img class="ci-ic" src="./icons/Gmail.png" alt="" width="22" height="22"><span><small>E-MAIL</small><strong>gutiajs@gmail.com</strong></span></span>↗</a><a class="ci" href="https://api.whatsapp.com/send/?phone=5541996713782" target="_blank" rel="noopener"><span class="ci-l"><img class="ci-ic" src="./icons/Whatsapp.png" alt="" width="22" height="22"><span><small>WHATSAPP</small><strong>+55 (41) 99671-3782</strong></span></span>↗</a><div class="ci"><span><small>BASE</small><strong>Curitiba, PR · Brasil</strong></span>⌖</div></div>
-</div></section>
+</div></div></section>
 </main>
 <footer>© <span id="year"></span> Gabriel Felipe · CAFÉ</footer>
 
@@ -382,7 +426,7 @@ body{isolation:isolate}
 const T={
 pt:{pm_open:'Ver detalhes de',pm_close:'Fechar detalhes do projeto',pm_features:'Destaques',pm_tech:'Tecnologias',pm_github:'Ver no GitHub',pm_live:'Acessar site'},
 en:{n_home:'Home',n_about:'About',n_skills:'Toolkit',n_proj:'Projects',n_exp:'Experience',n_cert:'Certificates',n_contact:'Contact',n_cta:'Let’s talk ↗',kick:'Portfolio {year} · open to projects',h1:'Ideas into <span>digital experiences.</span>',sub:'I’m Gabriel, a full-stack developer and digital creator. I build useful products, expressive interfaces and experiences worth remembering.',b_work:'Explore projects',b_talk:'Contact me',b_cv:'View résumé',id_bio:'Full-stack developer and digital creator. I turn ideas into fast, accessible interfaces with personality — always keeping the person on the other side of the screen in mind.',id_years:'years of experience',id_proj:'projects built',a_title:'Technology with <em>intent.</em>',a_intro:'I turn complex ideas into clear, useful, enjoyable digital products.',age15:'15 years old',age17:'17 years old · today',a_h:'Developer, interface designer, and someone who likes making things real.',a_p1:'I have over a year of experience creating web solutions. I enjoy turning ideas into intuitive, accessible, functional interfaces with a focus on the people using them.',a_p2:'My journey began at 15. Since then I’ve studied development, design and content creation to build projects that solve real problems and connect people.',s1:'published projects',s2:'clients served',s3:'year of experience',s4:'technologies used',t_title:'Tools to <em>build.</em>',t_intro:'A practical mix of frontend, backend, data and design — chosen for the problem, not the trend.',t_cta:'See them at work',p_title:'Products in <em>motion.</em>',p_intro:'Projects showing how design, code and purpose can work together.',pj1:'A productivity operating system that runs in the browser.',pj2:'A complete digital presence: websites, landing pages and experiences for businesses.',pj3:'Real-time productivity overlays for creators and livestreams.',pj4:'A simple, polished way for creators to bring their links together.',pj5:'A site for computer retail and repair across computers, phones and consoles.',pj6:'A Pix donation-alert platform for livestreams.',p_gh:'More on GitHub',pm_open:'View details of',pm_close:'Close project details',pm_features:'Highlights',pm_tech:'Technologies',pm_github:'View on GitHub',pm_live:'Visit website',e_title:'Learning in <em>progress.</em>',e_intro:'A journey shaped by practice, curiosity and steady growth.',x1:'Creating intuitive interfaces, visual systems and interactive prototypes for web and mobile.',x2:'Web development with HTML, CSS, JavaScript, PHP and MySQL, focused on responsive interfaces and functional apps.',x3:'Sharing the development journey and joining communities around learning, creativity and technology.',c_title:'44 learning milestones.',c_sub:'Explore courses, skills and certificates in an interactive collection.',c_cta:'Open collection',k_title:'Let’s build something that matters.',k_sub:'Open to projects, opportunities and conversations about technology and digital creativity.'},
-es:{n_home:'Inicio',n_about:'Sobre mí',n_skills:'Herramientas',n_proj:'Proyectos',n_exp:'Experiencia',n_cert:'Certificados',n_contact:'Contacto',n_cta:'Hablemos ↗',kick:'Portafolio {year} · disponible para proyectos',h1:'Ideas que crean <span>experiencias digitales.</span>',sub:'Soy Gabriel, desarrollador full-stack y creador digital. Construyo productos útiles, interfaces expresivas y experiencias memorables.',b_work:'Explorar proyectos',b_talk:'Contáctame',b_cv:'Ver currículum',id_bio:'Desarrollador full-stack y creador digital. Convierto ideas en interfaces rápidas, accesibles y con personalidad, pensando siempre en quien está al otro lado de la pantalla.',id_years:'años de experiencia',id_proj:'proyectos creados',a_title:'Tecnología con <em>intención.</em>',a_intro:'Transformo ideas complejas en productos digitales claros, útiles y agradables.',age15:'15 años',age17:'17 años · hoy',a_h:'Desarrollador, diseñador de interfaces y creador de soluciones.',a_p1:'Tengo más de un año de experiencia creando soluciones web. Me gusta convertir ideas en interfaces intuitivas, accesibles y funcionales, centradas en quienes las usan.',a_p2:'Mi camino empezó a los 15 años. Desde entonces estudio desarrollo, diseño y creación de contenido para construir proyectos que resuelven problemas y conectan personas.',s1:'proyectos publicados',s2:'clientes atendidos',s3:'año de experiencia',s4:'tecnologías usadas',t_title:'Herramientas para <em>construir.</em>',t_intro:'Una mezcla práctica de frontend, backend, datos y diseño, elegida para cada problema.',t_cta:'Ver en acción',p_title:'Productos en <em>movimiento.</em>',p_intro:'Proyectos donde diseño, código y propósito trabajan juntos.',pj1:'Un sistema de productividad que funciona en el navegador.',pj2:'Presencia digital para negocios: sitios, landing pages y experiencias.',pj3:'Overlays de productividad en tiempo real para creadores y directos.',pj4:'Una forma sencilla de reunir los enlaces de creadores.',pj5:'Sitio para una tienda y servicio técnico de informática.',pj6:'Plataforma de alertas de donaciones Pix para transmisiones.',p_gh:'Más en GitHub',pm_open:'Ver detalles de',pm_close:'Cerrar detalles del proyecto',pm_features:'Aspectos destacados',pm_tech:'Tecnologías',pm_github:'Ver en GitHub',pm_live:'Visitar sitio web',e_title:'Aprendizaje en <em>progreso.</em>',e_intro:'Una trayectoria guiada por la práctica, la curiosidad y la evolución.',x1:'Creación de interfaces intuitivas, sistemas visuales y prototipos para web y móvil.',x2:'Desarrollo web con HTML, CSS, JavaScript, PHP y MySQL, con foco en soluciones responsivas.',x3:'Comparto mi camino de desarrollo y participo en comunidades de tecnología y aprendizaje.',c_title:'44 hitos de aprendizaje.',c_sub:'Explora cursos, habilidades y certificados en una colección interactiva.',c_cta:'Abrir colección',k_title:'Creemos algo que importe.',k_sub:'Abierto a proyectos, oportunidades y conversaciones sobre tecnología y creatividad digital.'}};
+es:{n_home:'Inicio',n_about:'Sobre mí',n_skills:'Herramientas',n_proj:'Proyectos',n_exp:'Experiencia',n_cert:'Certificados',n_contact:'Contacto',n_cta:'Hablemos ↗',kick:'Portafolio {year} · disponible para proyectos',h1:'Ideas que crean <span>experiencias digitales.</span>',sub:'Soy Gabriel, desarrollador full-stack y creador digital. Construyo productos útiles, interfaces expresivas y experiencias memorables.',b_work:'Explorar proyectos',b_talk:'Contáctame',b_cv:'Ver currículum',id_bio:'Desarrollador full-stack y creador digital. Convierto ideas en interfaces rápidas, accesibles y con personalidad, pensando siempre en quien está al otro lado de la pantalla.',id_years:'años de experiencia',id_proj:'proyectos creados',a_title:'Tecnología con <em>intención.</em>',a_intro:'Transformo ideas complejas en productos digitales claros, útiles y agradables.',age15:'15 años',age17:'17 años · hoy',a_h:'Desarrollador, diseñador de interfaces y creador de soluciones.',a_p1:'Tengo más de un año de experiencia creando soluciones web. Me gusta convertir ideas en interfaces intuitivas, accesibles y funcionales, centradas en quienes las usan.',a_p2:'Mi camino empezó a los 15 años. Desde entonces estudio desarrollo, diseño y creación de contenido para construir proyectos que resuelven problemas y conectan personas.',s1:'proyectos publicados',s2:'clientes atendidos',s3:'año de experiencia',s4:'tecnologías usadas',t_title:'Herramientas para <em>construir.</em>',t_intro:'Una mezcla práctica de frontend, backend, datos y diseño, elegida para cada problema.',t_cta:'Ver en acción',p_title:'Productos en <em>movimiento.</em>',p_intro:'Proyectos donde diseño, código y propósito trabajan juntos.',pj1:'Un sistema de productividad que funciona en el navegador.',pj2:'Presencia digital para negocios: sitios, landing pages y experiencias.',pj3:'Overlays de productividad en tiempo real para creadores y directos.',pj4:'Una forma sencilla de reunir los enlaces de creadores.',pj5:'Sitio para una tienda y servicio técnico de informática.',pj6:'Plataforma de alertas de donaciones Pix para transmisiones.',p_gh:'Más en GitHub',pm_open:'Ver detalles de',pm_close:'Cerrar detalles del proyecto',pm_features:'Aspectos destacados',pm_tech:'Tecnologías',pm_github:'Ver en GitHub',pm_live:'Visitar sitio web',e_title:'Aprendizaje en <em>progreso.</em>',e_intro:'Una trayectoria guiada por la práctica, la curiosidad y la evolución.',x1:'Creación de interfaces intuitivas, sistemas visuales y prototipos para web y móvil.',x2:'Desarrollo web con HTML, CSS, JavaScript, PHP y MySQL, con foco en soluciones responsivas.',x3:'Comparto mi camino de desarrollo y participo en comunidades de tecnología y aprendizaje.',c_title:'44 hitos de aprendizaje.',c_sub:'Explora cursos, habilidades y certificados en una colección interactiva.',c_cta:'Abrir colección',k_title:'Creemos algo que importe.',k_sub:'Abierto a proyectos, oportunidades y conversaciones sobre tecnología y creatividad digital.'};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const currentYear=new Date().getFullYear();
 const PT={};$$('[data-i]').forEach(e=>PT[e.dataset.i]=e.innerHTML);
@@ -549,4 +593,5 @@ const as=$$('.links a[href^="#"]');if('IntersectionObserver'in window){const o=n
 <script src="./JAVASCRIPT/project-banner.js"></script>
 <script src="./JAVASCRIPT/project-banners.js"></script>
 <script src="./JAVASCRIPT/project-modal.js"></script>
+<script src="./JAVASCRIPT/zoom-fallback.js"></script>
 </body></html>
